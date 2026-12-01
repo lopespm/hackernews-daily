@@ -33,28 +33,32 @@
 	</div>
 
 	
-	<div class="day__date">30 November 2026</div>
+	<div class="day__date">01 December 2026</div>
 		
 		<div class="story story_small-padding-bottom">
 			
 			<div >
 				<div class="story__title">
-					<h3><a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/">Why I can&#39;t sell you a €1 email inbox</a></h3>
+					<h3><a href="https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/">People report Claude sabotages any ML-related projects/tasks</a></h3>
 				</div>
 				<div class="story__comments">
 					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=50690685">
+						<a href="https://news.ycombinator.com/item?id=50698797">
 						
 							
-								<p class="story__comment_first line-clamp">"&gt; One of them is &#34;providers of publicly available electronic communications services&#34;You need a lawyer. Your interpretation may not be accurate, since email is not your primary service, blog publishing is. Email is your secondary or ancillary feature.Even if it is primary, you still need to understand who is a “providers of publicly available .. services“  or what does “publicly available” means. And even then, you need to understand or contest why law is treating google and you at the same level. Get a lawyer. Legal definition do not always have dictionary definition."</p>
-							
-						
-							
-								<p class="story__comment_others">"In Germany you also have to purchase a black box (SINA Box) to provide covered access to the government including police and security service (TKÜV, “Verordnung über die technische und organisatorische Umsetzung von Maßnahmen zur Überwachung der Telekommunikation”) when reaching 10.000 accounts, below that you have to act on request and manually."</p>
+								<p class="story__comment_first line-clamp">"Anecdata as I don&#39;t produce ML projects, but anytime I&#39;ve used Claude Code to work on tickets related to the ChatGPT or Mistral (my customers use them in addition to Claude) sandbox capabilities preventing correct use of some MCP tools, it started to get very lazy, almost refusing to work on it, with a condescending tone. This never happens elsewhere in this project.For a concrete example, instead of searching the web and docs about limitations of third party content access in the ChatGPT sandbox, it will say something like &#34;I don&#39;t know the specifics of ChatGPT&#39;s sandbox, we should ask the user if they used the correct settings.&#34;, or even suggest telling the users that the MCP is less capable with ChatGPT for the time being.This does not happen to me with any other task. And this is wrong because in the end, getting people to actually adopt (any) AI tools is certainly more beneficial to Anthropic in the long term than suggesting giving them a degraded experience pushing them to stay with the old trusted way.To be fair to them, Claude does use the MCP in a better way that the other chat offerings I tested :p ."</p>
 							
 						
 							
-								<p class="story__comment_others">"Try selling electronic hardware, similar requirement to register in all states for electronic waste handling even if you’re just selling a handful of hobby boards. Basically not worth the effort.[1] https://environment.ec.europa.eu/topics/waste-and-recycling/..."</p>
+								<p class="story__comment_others">"There&#39;s been a couple posts about this here.Including Anthropic saying Claude &#34;has not been trained to sabotage work&#34;, which could be a weasel word to say it&#39;s on their system prompt. 
+source:
+https://x.com/edwinarbus/status/2126507795642187855A repo for sabotage tracking:
+https://github.com/ibehnam/saboshiA small experiment trying to measure it:
+https://xinyadu.github.io/blog/claude-code-sabotage.html"</p>
+							
+						
+							
+								<p class="story__comment_others">"Anthropic have been very clear that they think RSI is possible, dangerous, and inevitable; and that they believe their mission is to get there first. It would be an embarrassing own-goal if their tool happily helped someone else to beat them. Refusal instruction is fundamentally an ineffective safeguard because it shares the context/channel with untrusted user input that can be tailored to disable the refusal instructions. A more robust way to ensure Claude doesn’t undercut Anthropic’s mission is to post-train the public model to be bad at RSI-adjacent tasks, which apparently manifests like this.You and I may strongly disagree  with their mission, but we should remember they really do believe in it, and we should expect them to sincerely try to achieve it."</p>
 							
 						
 						</a>
@@ -67,23 +71,22 @@
 			
 			<div >
 				<div class="story__title">
-					<h3><a href="https://github.com/google-antigravity/antigravity-cli/issues/1890">Google Antigravity ACP using &#34;custom-agent&#34; consumes 4x quota per token</a></h3>
+					<h3><a href="https://github.com/QuixiAI/nvdriver">Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs</a></h3>
 				</div>
 				<div class="story__comments">
 					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=50686688">
+						<a href="https://news.ycombinator.com/item?id=50698903">
 						
 							
-								<p class="story__comment_first line-clamp">"Antigravity also returns HTTP 429 (Too Many Requests) everytime when you&#39;re using a system prompt that they don&#39;t like.I have verified this using requests that are identical except for a few trigger words in the system prompt.
-Here&#39;s a similar report for oh-my-pi: https://github.com/can1357/oh-my-pi/issues/11767Its absolutely bonkers that they have support for ACP but don&#39;t actually let you use it."</p>
-							
-						
-							
-								<p class="story__comment_others">"This is intentional according to google: https://github.com/google-antigravity/antigravity-cli/issues..."</p>
+								<p class="story__comment_first line-clamp">"Having worked briefly on GPU drivers (amd ex-ati) I&#39;m curious how this can be done.  There were myriad details inside that code that related directly to particular controls deep in the basics (micro cache enables, chicken bits, N-1 toggles, memory access radices, etc).  Many of them were set once, not dynamically.  And clearly not documented anywhere outside HQ.  And almost none had a visible effect...until a long chain of operations caused a fantastic crash, or trivial one.  Experienced people spent months with the manual, fancy tooling, and the hdl and the designers downstairs to get it shippable and then time was spent after shipping.I would say you can scan 100s of games to see how they operate the hw...but many games have individual engs assigned to work w game devs to hash out configs down long trees of operations...  this feels like learning Chinese with almost no feedback.  There are so many parts/corners of the internals that get manipulated.I could see moving from &#34;one clone of every apps&#39; code&#34; to &#34;common parts distilled,&#34; but what are the chances it could be reliable with code it hasn&#39;t been trained on that uses a novel feature?"</p>
 							
 						
 							
-								<p class="story__comment_others">"For me doing anything in any way adventurous with Gemini is a complete no-go: I cannot afford to lose my gmail and all the rest if Google decides they don&#39;t like something I am doing.Google&#39;s constant churn of product changes and cancellations means that a scenario where Google&#39;s changed something about anything over XMas and I come back to a gaping hole with incommunicado customer-support is just too high.The money goes to Anthropic, Openrouter, and Cerebras instead."</p>
+								<p class="story__comment_others">"Lots of peeps in this thread talking about the legality of clean-room.I&#39;m a proponent for abolishing intellectual property altogether.https://cdn.mises.org/Against%20Intellectual%20Property_2.pd..."</p>
+							
+						
+							
+								<p class="story__comment_others">"All of my Christmases have come at once!A while back I built up a 4u supermicro system with 8x GV100 32GB cards in it, plus a bunch of power, RAM and disk.It is the single noisiest server I&#39;ve ever encountered. Even by server standards, it sounds monsterous, and I feel sorry for my neighbours sitting inside other buildings when it&#39;s first starting up.Noise aside, it&#39;s been an absolute blast to test and experiment with, but the GV100 limitations have been extremely painful to live with, and it _sounds_ like this project makes all of that disappear. I will report back... eventually."</p>
 							
 						
 						</a>
@@ -96,22 +99,22 @@ Here&#39;s a similar report for oh-my-pi: https://github.com/can1357/oh-my-pi/is
 			
 			<div >
 				<div class="story__title">
-					<h3><a href="https://tinysfo.com/">Show HN: I made a tiny live replica of SFO</a></h3>
+					<h3><a href="https://news.ycombinator.com/item?id=50697631">Ask HN: Apple suspended my dev account 69 days ago and no human will respond</a></h3>
 				</div>
 				<div class="story__comments">
 					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=50681616">
+						<a href="https://news.ycombinator.com/item?id=50697631">
 						
 							
-								<p class="story__comment_first line-clamp">"Beautiful!Listen to &#39;KSFO Ground/Tower&#39; from here in the background to make it even more immersive: https://www.liveatc.net/search/?icao=KSFO"</p>
-							
-						
-							
-								<p class="story__comment_others">"That&#39;s pretty awesome.  You inspired me to see if Claude could make anything like this for PDX.  The answer is of course it can.  Not as pretty as yours, but still a nice miniature 3D representation of PDX including live plane status.Given that I just vibe coded it into existence on a whim, it has a few rough edges, but overall I am just blown away at how quickly it was put together.  Opus 5.5 is a pretty solid model.What an interesting world we live in.  I still love to code, always will, but being able to throw together things like this for laughs has it&#39;s own entertainment value.  Thank you for the inspiration!"</p>
+								<p class="story__comment_first line-clamp">"&gt; because I&#39;m &#34;located in the Russian Federation or the Republic of Belarus&#34;.The accounts gone, open a new one in Argentina - ensure there&#39;s no link between the new one and anything todo with Russia or Belarus.Any account that is in Russia or Belarus or has historic ties there, even if it has been moved, will likely trigger automated sanctions flags.  The damage to Apple for continue doing business with you is far greater than any benefit to giving you your account back.https://motolko.help/en-news/does-apple-begin-to-block-belar..."</p>
 							
 						
 							
-								<p class="story__comment_others">"Nice job. Between this, &#34;A miniature San Francisco with live buses, planes and boats&#34;, and &#34;Isometric SF&#34;, the Bay&#39;s gotten a lot of attention in the last couple of weeks.Show HN: A miniature San Francisco with live buses, planes and boats• https://news.ycombinator.com/item?id=50603589• https://smallsf.comShow HN: Isometric SF – A pixel-art map of the SF Bay Area• https://news.ycombinator.com/item?id=50487228• https://isometricsf.com/"</p>
+								<p class="story__comment_others">"I&#39;ve been trying to pay for a Developer Account enrollment for over 2 months. I&#39;m at about 30+ emails with Apple Developer support and still no closer to being able to pay. At least, I managed to get my case escalated to a &#34;Senior Advisor&#34; that seems just as clueless as preceding support agents. Latest advice: &#34;have you tried logging out and logging in again?&#34; After 30 emails, they should start getting the hint that the issue is on their end... Anyways, all I can say is Apple doesn&#39;t really seem to care about small time developers."</p>
+							
+						
+							
+								<p class="story__comment_others">"After reading this thread, a question/suggestion: if you are now permanently in Argentina, why not cut off your past: create a new Apple iCloud ID, and start fresh as an Apple Developer?"</p>
 							
 						
 						</a>
@@ -124,22 +127,23 @@ Here&#39;s a similar report for oh-my-pi: https://github.com/can1357/oh-my-pi/is
 			
 			<div >
 				<div class="story__title">
-					<h3><a href="https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing">Gmail &#34;Send as&#34; ends January 2027</a></h3>
+					<h3><a href="https://twitter.com/AndrewCurran_/status/2127127873802911864">Anthropic has made a major breakthrough in theoretical cryptanalysis</a></h3>
 				</div>
 				<div class="story__comments">
 					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=50681509">
+						<a href="https://news.ycombinator.com/item?id=50691466">
 						
 							
-								<p class="story__comment_first line-clamp">"If you don&#39;t want to read this LLM generated prose, this is the official announcement post: https://support.google.com/mail/answer/17101213.&gt; Starting January 2027: Send emails from third-party email address support ends: The “Send as” feature allows you to send emails from a different address you own, such as work aliases or non-Gmail accounts. You will no longer be able to send mail from third-party email accounts in Gmail on the web or in the Gmail mobile apps. Gmail-to-Gmail aliases and Google Workspace “Send as” functionality is not affected."</p>
-							
-						
-							
-								<p class="story__comment_others">"From my welcome email over 20 years ago: &#34;So go ahead and give it a try. In the meantime, we&#39;ll keep working on making Gmail the best email service around. Thanks for joining us for the ride. We hope you&#39;ll enjoy Google&#39;s approach to email.&#34;How the mighty have fallen... I was hoping they&#39;d walk back from this change but alas. I can&#39;t believe I&#39;ll finally be setting up Thunderbird and using a non-web-mail client for the first time in decades. At least I don&#39;t need the send-as feature often; my setup is like others where I have catch-alls on domains and only occasionally need to reply from one of those aliases and that goes through an AWS SES SMTP server."</p>
+								<p class="story__comment_first line-clamp">"I really don&#39;t think I understand why this post eventually gets around to suggesting we need to build &#34;Machine Money&#34;. What does machine money have to do with cryptography breakthroughs? And why does it sound like a bait and switch sales pitch? (I&#39;m not saying it is, but it really took me by surprise and made me question the goal of the entire post)"</p>
 							
 						
 							
-								<p class="story__comment_others">"The third-party account support must have been a huge pain, but what&#39;s strange here is the timing.Making and maintaining software has never been cheaper. Keeping users in your ecosystem has never been more valuable. So why do something that will make tens of millions of users consider switching ecosystems now of all times?I thought nothing could move me off Gmail at this point, but having to send mail from the Gmail address is untenable. A workspace domain isn&#39;t an option either.Like, is delivery sans-DKIM about to become impossible or something?"</p>
+								<p class="story__comment_others">"It is a quasi poly quantum algorithm for module lattices, ie. ML-kem and ML-DSA. I checked the hash it matches.title: &#34;Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings&#34;
+Source: https://x.com/_mixy1/status/2127374724791697629"</p>
+							
+						
+							
+								<p class="story__comment_others">"How major could the announcement really be? Any major findings on ECC or AES would need to be kept under wraps with at least 12 months lead time for critical systems to be patched. And even then it would leak to the press. Breakage of those systems would be a society scale disruptive event, like Covid, but probably more disruptive economically."</p>
 							
 						
 						</a>
@@ -152,25 +156,22 @@ Here&#39;s a similar report for oh-my-pi: https://github.com/can1357/oh-my-pi/is
 			
 			<div >
 				<div class="story__title">
-					<h3><a href="https://twitter.com/complex_maths/status/2126864616538165581">Google account banned due to Gemini usage?</a></h3>
+					<h3><a href="https://twitter.com/justalexoki/status/2127397764250456277">Cryptanalytic result from Anthropic: paper title leaked</a></h3>
 				</div>
 				<div class="story__comments">
 					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=50687973">
+						<a href="https://news.ycombinator.com/item?id=50701252">
 						
 							
-								<p class="story__comment_first line-clamp">"Update incase you missed:The root issue behind this seemed to be a combo of a few things.
-I didn&#39;t use the account for a while. 
-On top of that, I activated a gift which was a trial period. 
-The combination of these two things tripped a few fraud signals and understandably disabled the account.To be clear, this was not directly related to my usage of the Antigravity products. Using antigravity with your google account is perfectly safe.https://x.com/itsnoahd/status/2127063986550034473"</p>
+								<p class="story__comment_first line-clamp">"So do I have this roughly right, as we understand it so far?:- RSA (integer factorization) and Elliptic Curve Cryptography have been known to be weak to quantum computers for some time- Lattice cryptography was supposed to be a quantum computer-safe replacement for above- The standards committee chose to use a weaker version of lattice cryptography to keep keys a little smaller. This would be somewhat analogous to limiting RSA to only using Mersenne Primes, instead of all Primes. This choice opened up a new attack surface- Anthropic found a new theoretic quantum attack on the weaker form of lattice cryptography currently deployed- The weakness is not extended (so far) to the stronger form of lattice cryptography (not in use?)- The size of quantum computer required to break any of these (traditional or lattice) is still (likely) &gt;10 years away?"</p>
 							
 						
 							
-								<p class="story__comment_others">"This is why people say you want to avoid doing anything that is remotely risky -- including a potentially &#34;dangerous&#34; prompt in Gemini -- with your main Google account.For me, that means I don&#39;t use Gemini in the first place, and have fully moved off Gmail years ago."</p>
+								<p class="story__comment_others">"&gt;Michael DeBono used Gemini and Fable to decrypt the title, basically just by guessing every plausible thing it could be.Even if it&#39;s a very domain-specific sentence, how on Earth do you &#34;just guess&#34; a 127-character/16-word string? That just seems impossible even when scoped down to the set of all valid titles for a cryptographic research paper."</p>
 							
 						
 							
-								<p class="story__comment_others">"Every time one of these large companies does something like this and the user posts it to social media, I have never thought: wow what a great company.It&#39;s always: 1) why did he need to post this to social media; 2) the customer service must be the worst, since they obviously didn&#39;t reply to this through regular channels; 3) they&#39;re probably only replying to them because they have a lot of followers and its getting attention; 4) bet there are a lot of people who couldn&#39;t get a reply; 5) if I was using this service, I would be SOL since I don&#39;t have a popular social media account; 6) I should probably not use their services for anything important.It&#39;s not a customer relations win, no matter what the reason turns out to be."</p>
+								<p class="story__comment_others">"A paper from May at [1] claims a polynomial-time quantum algorithm costing 1.4 million physical qubits / 1400 logical qubits for attacking ML-KEM-1024 (and also attacking NTRU, Falcon, Hawk and similar lattice-based schemes). It&#39;s not the only paper in recent years that has claimed polynomial-time quantum attacks.[2] Even if earlier papers were rescinded due to errors, it appears that cryptographers are expecting to eventually find that ML-KEM-1024 etc won&#39;t live up to their intended goal of providing long duration protection against quantum computers?Perhaps Anthrophic have made further advances on proving a lower number of physical / logical qubits a quantum computer would need to have to effectively break the likes of ML-KEM-1024?edit: also adding in for reference a recent paper which proposes that RSA-2048 can be broken in ~3 days with 22593 physical qubits / 1433 logical qubits.[3][1] Module Lattice Security (Part IV): Probabilistic Polynomial Quantum Attack on Module-LWE over 2-Power Cyclotomics, Ming-Xing Luo, https://arxiv.org/pdf/2605.17412[2] https://nigelsmart.github.io/LWE.html[3] Shor’s algorithm compiled on cat qubits: 22 593 qubits for RSA-2048 in 3.14 days, Pappalardo et al, https://arxiv.org/pdf/2610.37839"</p>
 							
 						
 						</a>
@@ -183,35 +184,23 @@ The combination of these two things tripped a few fraud signals and understandab
 			
 			<div >
 				<div class="story__title">
-					<h3><a href="https://blog.jsbarretto.com/post/understanding">The importance of understanding what is going on</a></h3>
+					<h3><a href="https://bencane.com/posts/2026-11-25-failover-often/">If you want failover to work well, use it often</a></h3>
 				</div>
 				<div class="story__comments">
 					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=50682381">
+						<a href="https://news.ycombinator.com/item?id=50689816">
 						
 							
-								<p class="story__comment_first line-clamp">"A serious fear is that we are creating a world that is too complex for its inhabitants to repair. In the last few weeks, we&#39;ve had a long FAA outage, a medium sized Delta Airlines outage, and it&#39;s almost routine for Microsoft services to be down. This, combined with overly centralized systems, is a serious risk for society.This is a problem right now, before LLMs replace people who knew how it worked.&#34;The mending apparatus is itself in need of mending.&#34; - The Machine Stops,  E. M. Forster (1909).[1]  Yes, the year 1909.[1] https://en.wikipedia.org/wiki/The_Machine_Stops"</p>
-							
-						
-							
-								<p class="story__comment_others">"&gt; My greatest fear is that we are creating a world that is too complex for its inhabitants to understand.Has the world ever been so simple that a single inhabitant, or even the sum of all inhabitants, fully understood it in a meaningful way?  Even if you took the sum of our current understanding of the world across every possible vector - mathematics, physics, sociology, aesthetics, etc. - and transplanted it into a pre-computing era, there would still be heaps of things that we don&#39;t understand.  And without computing, considerably fewer people would even be able to access a fraction of that understanding.I guess one of my gripes about the way people talk about the AI revolution is that it oversimplifies the past and/or the present.  We talk about AI disempowering people as if the vast majority of the world&#39;s population is not already disempowered.  We talk about AI making the world incredibly complex as though it is not already complicated beyond the ability of any mind to grasp at once.  We talk about past technological revolutions as though they were just blips on the radar, because we are the descendants of the people who were not consumed therein.  Even if AI (as a phenomenon) winds up being the biggest, baddest thing that has ever happened, we should not pretend that we as a species have no experience with big, bad things."</p>
+								<p class="story__comment_first line-clamp">"A thousand times, yes. I now do rolling reboots in my clusters, partly because I needed to get a lot better about keeping them patched.Once you trust your HA, you just take the server or service offline, do what you need to do, and then turn it back on. And you have a backup plan of “it’s trivial to just spin up a new server because we made sure to test that regularly, too”.Occasionally we do “pull the power cord” (or more realistically tell the ups/peu to turn it off), and then testing that AMT/iLO/iDRAC/whatever functions to turn it back on. If you have things set up properly this can all happen with almost no effort via an agent harness.The same is true if you’re relying on clustered storage or RAID at all. You’d better periodically just fail over off a drive (and should do this rolling) instead of waiting for a drive to fail."</p>
 							
 						
 							
-								<p class="story__comment_others">"&#34;A person who can debug a device
-driver or a distributed system is a person who can be trusted in a Hobbesian
-nightmare of breathtaking scope; a systems programmer has seen the terrors
-of the world and understood the intrinsic horror of existence. The systems
-programmer has written drivers for buggy devices whose firmware was
-implemented by a drunken child or a sober goldfish. The systems programmer has traced a network problem across eight machines, three time zones,
-and a brief diversion into Amish country, where the problem was transmitted
-in the front left hoof of a mule named Deliverance. The systems programmer has read the kernel source, to better understand the deep ways of the
-universe, and the systems programmer has seen the comment in the scheduler that says “DOES THIS WORK LOL,” and the systems programmer has
-wept instead of LOLed, and the systems programmer has submitted a kernel
-patch to restore balance to The Force and fix the priority inversion that was
-causing MySQL to hang. A systems programmer will know what to do when
-society breaks down, because the systems programmer already lives in a
-world without law.&#34;Excerpt from The Night Watch by James Mickens"</p>
+								<p class="story__comment_others">"I think there&#39;s a broader point here, which is if you want _anything_ to work well, use it often. Bugs spawn easier in rarely exercised code. One of the things I&#39;ll often push at work is that if we _have to_ be good at handling some Rare Scary Thing[0] then we should, if practical, try to bring the scary part into more commonly exercised code, because it makes the Scary Thing happen more often and you&#39;ll get better at it faster. Otherwise you end up making the happy path work and just kind of hope you covered the rest of it[1].Failover is a great example because in many business cases you _have to_ be good at it when you have the very bad day, but there are ways to avoid it in steady state.[0] E.g.: Complex authz logic, deploys, interactions with a fragile remote service, etc.
+[1] Obviously you shouldn&#39;t just cover the happy path, but you and the people you work for probably like money and it will be hard to justify pre-bulletproofing some edge case than the median one."</p>
+							
+						
+							
+								<p class="story__comment_others">"I like the idea of injecting failover into the release process. Another similar approach is chaos engineering, where you intentionally introduce failures to validate your systems&#39; reliability.When I was at PagerDuty we regularly ran Failure Fridays (perhaps they still do). The goal was to identify a victim sub-system and start applying all sorts of failures to it - excessive latencies, dropped server connections, availability zone outages, etc. It was all done in a controlled manner, with the operations team sitting together with the service owners. The idea was that even if there is an impact to the customer, it&#39;s much better to catch it now and fix the underlying issue with many eyes on it, rather than a bleary-eyed on-call dealing with it in the middle of the night. This sort of exercise was very scary to get started with, and only minimally-impacting failures were introduced, but over time we got to the point where we were comfortable with simulating a full region outage.That said, such investments in reliability made sense for PagerDuty. If a company can survive just fine with 2-3 nines of availability,  it&#39;s a lot harder to make the business case for it."</p>
 							
 						
 						</a>
@@ -224,22 +213,24 @@ world without law.&#34;Excerpt from The Night Watch by James Mickens"</p>
 			
 			<div >
 				<div class="story__title">
-					<h3><a href="https://www.attentionshoppers.net/">Attention Kmart shoppers – music played over the store PA</a></h3>
+					<h3><a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate">Claude and I found a dwarf planet candidate</a></h3>
 				</div>
 				<div class="story__comments">
 					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=50684400">
+						<a href="https://news.ycombinator.com/item?id=50693649">
 						
 							
-								<p class="story__comment_first line-clamp">"What I like about these is that yes it&#39;s easy-listening kind of stuff, but the in-store ads are very calm and relaxing compared with modern-day radio ads, so you can just have this on in the background while you work.This also gave me an interesting idea: have a music stream like this, but instead of having the ads, have your own personal messages and notifications (local weather report, maybe a quick status of an email that arrived recently, etc). I generally don&#39;t have notifications turned on and prefer to check email and text messages every once in a while, but having them queued up and played every few songs might be interesting."</p>
-							
-						
-							
-								<p class="story__comment_others">"One of the things I find most refreshing about these as a 30 year old is that I&#39;ve always lived in the age of data science. I am sure that most in-store soundtracks now are backed by studies showing what chime before a commercial gets the most attention (along with the volume and tone of the voice), what bpm and genre of song causes people to be upsold more by deals, etc.In lieu of those data points in the 80s and 90s, these tapes seem to be governed by taste and empathy for what would be a pleasing shopping experience. It is clear to me that an A-B tested world does not make for an optimally pleasing consumer experience, and in fact in many ways to actively works towards maximizing my cognitive load.It makes me nostalgic for a time and attitude towards the consumer that I never got to experience.Favorite track so far: The opening of July 1990"</p>
+								<p class="story__comment_first line-clamp">"I think that the star (pun not intended) of the show here is not Claude, it is the Vera Rubin observatory.We now have a state-of-the-art telescope scanning the whole sky repeatedly and making the data public. I think it is unprecedented on that scale. AI or not, I expect to see a lot of such discoveries, both by amateurs and by professional astronomers.And Vera Rubin is particularly well suited to finding objects in the solar system, including dwarf planets."</p>
 							
 						
 							
-								<p class="story__comment_others">"As a Gen Zer, I love Muzak and 70s slop music like this. I think people objected to it because it was overplayed, but the arrangements and musicianship are really fantastic. It&#39;s technically very well-constructed and well arranged music, but without knowing who the arranger, musicians, and conductor is. I think that&#39;s the part that people find most unappealing, not being able to put a face or a name to the music. Sure, the arrangements aren&#39;t terribly adventurous and the melodies chosen are sometimes cheesy, but I like it."</p>
+								<p class="story__comment_others">"I thought the title strange since analyzing stellar images, fitting trajectories, and cranking through thousands of orbital hypotheses is well-suited to mathematical scientific algorithms, and seemingly poorly suited to LLMs.&gt; Claude ... spotted a bug in the orbit codeThis makes perfect sense as that role is well-suited to Claude&#39;s strengths.I&#39;m not sure Claude deserves top billing for that, as I doubt many would publish or click on an article titled &#34;Clang-tidy and I Found a Dwarf Planet Candidate?&#34;Maybe it&#39;s warranted, but it depends what Claude was asked; it would help to better understand Claude&#39;s role in this."</p>
+							
+						
+							
+								<p class="story__comment_others">"Cool!
+I used to work for a NASA mission calculating orbits of asteroids/comets in the solar system. I expect we are going to have a huge number more of these types of discoveries in the next few years due to a few telescopes coming online. From the images you posted it looks like that guy was near the galactic plane, which makes him hard to spot.Here are the orbits of known objects in the solar system:
+https://dahlend.github.io/ketev/#t=2026-11-30.0393&amp;v=AfEKCQI...Once the MPC puts out an orbit for your object I will add it to the visualizer.If you have the observations in the MPC standard format, here is an orbit fitter you may want to try:https://dahlend.github.io/fit/That is using an open source package that you can use to fit it yourself if you want."</p>
 							
 						
 						</a>
@@ -252,23 +243,22 @@ world without law.&#34;Excerpt from The Night Watch by James Mickens"</p>
 			
 			<div >
 				<div class="story__title">
-					<h3><a href="https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail">&#39;Enormous fear&#39;: Scientist shares arrest by ICE despite pristine paper trail</a></h3>
+					<h3><a href="https://weights-as-code.pages.dev/">I built an LLM where Gemini 4 wrote the initial weights as code</a></h3>
 				</div>
 				<div class="story__comments">
 					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=50686093">
+						<a href="https://news.ycombinator.com/item?id=50699217">
 						
 							
-								<p class="story__comment_first line-clamp">"As someone that went to work academically in Europe. I can&#39;t figure it out why going to USA and being exposes to those risks is a sane/smart choice. 
-Can anyone explain to me?I had my fare share of racist exposure in Europe too, but I never feared to be arrested/kidnapped/shot for whom I am, for how I looks like, etc."</p>
-							
-						
-							
-								<p class="story__comment_others">"He overstayed the original date of his H1-B visa, but was allowed to continue to work for an additional 240 days while his renewal application (since approved) was pending.It seems that when his green card was denied during that period, ICE mistakenly thought he was illegally in the country either due to not checking the status of his pending renewal or by assuming his H1-B renewal was also denied."</p>
+								<p class="story__comment_first line-clamp">"I tried using Fable 5.1 a few weeks ago to craft a neural network (that simulated a much more expensive financial risk calculation engine that executes large numbers of Monte Carlo simulations). It came up with a network that agreed with the simulation around 98% of the time. But the resulting network couldn&#39;t then be used as a starting point for further &#34;traditional&#34; training through gradient descent; it was far too sensitive.It turned out that instead of using weights with small absolute values (e.g. -2 &lt; w &lt; 2) it had in some parts of the network HUGE weights (like 10^10 in some cases), and if a result was, say, the difference between two weights like 10,000,000,000 - 10,000,000,002 = -2, then a &#34;tiny&#34; weight nudge of even one millionth resulted in things like 10,001,000,000 - 9,999,000,002 = 1998, which sent the results wildly off. So it was far too sensitive to any such changes to be trainable. Shrinking the nudge steps to 1/10^10 helped eliminate the sensitivity, but then made the changes in smaller weights in the &#34;normal&#34; range far too tiny to have any effect, so the network couldn&#39;t improve at all. It was easier to just start from random weights.I didn&#39;t try it, but I suspect that if my prompt had told fable to keep all values/slopes inside a small range and to work in log units it might have turned out rather better."</p>
 							
 						
 							
-								<p class="story__comment_others">"And that is why I left the USA. I&#39;m just a green card holder.I wouldn&#39;t have survived an ICE jail, too many meds I rely on, and they barely give out ibuprofen.I sure would like to see my wife again.So yeah, elections have consequences."</p>
+								<p class="story__comment_others">"This is called a Gödel Machine: a program that rewritews itself whenever it can prove the rewrite will do better. I remember reading about this on 2017 with the name Hypernetworks, a network that outputs the weights of another. With the current generation, it seems like a good timing for this approach to work."</p>
+							
+						
+							
+								<p class="story__comment_others">"I don&#39;t see how this relates to WSP. The agent wrote a program to extract statistics and trained a model on top of it. Besides, the comparison at same number of trainable parameters forgets the many non-trainable parameters. Equal memory/disk space would be more appropriate."</p>
 							
 						
 						</a>
@@ -281,22 +271,22 @@ Can anyone explain to me?I had my fare share of racist exposure in Europe too, b
 			
 			<div >
 				<div class="story__title">
-					<h3><a href="https://bannedfromgoogle.com/">Banned from Google?</a></h3>
+					<h3><a href="https://cirg.org/statements/1/">Initial Assessment of Anthropic&#39;s Findings on Lattice Cryptography</a></h3>
 				</div>
 				<div class="story__comments">
 					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=50693315">
+						<a href="https://news.ycombinator.com/item?id=50707834">
 						
 							
-								<p class="story__comment_first line-clamp">"Earlier this year I was permanently banned from making apps for the google play store. People on reddit love to point out that &#39;it must have been well deserved if google banned you&#39; to the thousands of people posting about the same issue, but I promise you I was not doing anything that remotely warrants even a temp ban.I made a unique tarot reading app - I was going to have my mother make videos on tiktok reading out peoples questions and answering the tarot live on air - a bit of interactive fun, funnily enough I had assistance with googles AI gemini to make this easier for me - I had fun building it. It was a brand new google play dev account, paid the $25. I was in the middle of finding the compulsory 12 testers (very difficult when you don&#39;t know many people), and boom, banned for &#39;high risk behaviour&#39;?They won&#39;t tell me what high risk behaviour I contributed to, and trust me their appeal process is not a process, its a (ai) computer that says no. I can never make an app again, any new accounts will be banned according to google&#39;s terms itself. Still don&#39;t know why, as a programmer you can imagine not being able to build apps for half the population may be an issue but what can I do lol"</p>
-							
-						
-							
-								<p class="story__comment_others">"Google has a great model, a mediocre harness, and a terrible set of [or enforcement of their] ToS.Gemini&#39;s latest X post was swamped with posts stating &#34;I won&#39;t risk having my Gmail account deleted in order to try your model.&#34;It would be sensible for them to adjust their terms of service to treat those products separately (it&#39;s not inconceivable that antitrust regulation pushes large companies in this direction anyway). But Google&#39;s long been rumored to have their legal departments make these sorts of decisions over their product people."</p>
+								<p class="story__comment_first line-clamp">"So it&#39;s a galactic algorithm for quantum computers that breaks a hypothetical (much bigger) version of some preferred PQC algorithms (like ML-KEM and ML-DSA). As far as &#34;breaks&#34; go, this could have been much worse.The good news is that even optimized versions of this break couldn&#39;t be executed today (no cryptographically relevant quantum computers exist yet, very hard engineering problem), and we have other unaffected PQC algorithms to use instead.The bad news is that successful attacks can retroactively decrypt captured messages (Harvest Now Decrypt Later), and none of our PQC alternatives are in as good a position regarding standardization/support/performance/message size as ML-KEM. So I hope it stays &#34;galactic&#34;.ML-DSA  signatures can&#39;t be attacked retroactively, and PQC signature support is not great yet anyway, so it&#39;s not as affected. Unfortunately the PQC signature alternatives all come with even more annoying downsides.My (somewhat obvious) recommendation as an engineer in the cryptography department of a bank: make sure you know where crypto is used in your systems, especially asymmetric algorithms (shakier math), and invest in crypto agility to be able to switch algorithms as easily as applying patches. And do hybrid encryption. Migrating away from ML-KEM/-DSA to other PQC algorithms doesn&#39;t feel necessary yet, but I&#39;ll be watching the attack progress very closely."</p>
 							
 						
 							
-								<p class="story__comment_others">"I was banned in 2006 from adsense because somebody took the time to do click fraud on my ads and I&#39;ve been barred from opening a youtube channel or any blog or gmail accountI don&#39;t know how many people there are like me where we are just completely blacklisted from Google and any of its servicesBasically I watch youtube without having logged in and I can&#39;t use any of its services theres nobody to talk to and I believe that I&#39;ve been barred from Google&#39;s employment because when I got through someone at Google it would also go silent the moment it exchanges hand from recruiter to Google and recruiters will not speak to me.It&#39;s a bit strange knowing all these new Google stuff coming out and I cannot use it because I was framed over adsense and there&#39;s no recourse for me to correct it either."</p>
+								<p class="story__comment_others">"From what I understand, no NIST security targets have been broken (even theoretically), because &gt;2^{1000} is wildly worse than guessing a 128-bit key (≈2^{128} classical ops/AES-128 benchmark)?However, an assumption about structured lattices resisting asymptotic quantum shortcuts was broken: the fastest quantum attacks on structured module lattices were thought to scale exponentially as the polynomial size (n) grew (for fixed rank k), Anthropic showed it scales more slowly (quasi-polynomially).I don&#39;t know the math behind crypto algorithms, so my best analogy is that this is like we assumed drag always grows at a certain rate relative to how fast you go, but then we discover that once you cross an extreme threshold, shockwave compression kicks in and drag suddenly flattens out along a totally different curve. It means that as we build faster planes, we need to update our models and designs."</p>
+							
+						
+							
+								<p class="story__comment_others">"&#34;Anthropic said it found no improvement in classical (non-quantum) attacks on any mainstream lattice cryptosystems of either flavor, or in quantum attacks on the unstructured ones.Moreover, other findings in its report strengthen the theoretical foundation for cryptography based on unstructured lattices.We view this as meaningful evidence in support of the post-quantum security of mainstream unstructured-lattice systems.&#34;"</p>
 							
 						
 						</a>
@@ -309,22 +299,23 @@ Can anyone explain to me?I had my fare share of racist exposure in Europe too, b
 			
 			<div >
 				<div class="story__title">
-					<h3><a href="https://github.com/pocketbase/pocketbase/issues/7872">PocketBase has moved off GitHub</a></h3>
+					<h3><a href="https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/">Philip Emanuel Weidmann, developer of Heretic, found dead</a></h3>
 				</div>
 				<div class="story__comments">
 					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=50682659">
+						<a href="https://news.ycombinator.com/item?id=50704546">
 						
 							
-								<p class="story__comment_first line-clamp">"Hosted on an instance of BugStage,[0] a simple git forge for single-maintainer projects, authored by the same maintainer as PocketBase.Looks like a neat project! I like that it has this caveat front and center:&gt; Please adjust (and lower) your expectations&gt; BugStage is a side project.&gt; In fact, it is a side-project of a side-project (PocketBase) of a side-project (Presentator).&gt; I hope that you&#39;ll find it useful BUT note that I&#39;ve tailored it for my own personal needs and it has a very narrow scope:...I&#39;m in the process of archiving all my GitHub projects and moving them to other forges. I like the idea of a forge optimized for single-maintainer projects, though I still prefer having a managed forge. I tried Codeberg for a while and had a poor experience, but I&#39;m on Codefloe[1] now and loving it. It&#39;s a fork of Forgejo with its own custom CI system (a fork of WoodpeckerCI), but it&#39;s super performant, and the maintainer is incredibly responsive, and new useful features roll out almost every week.[0] https://bugstage.dev/[1] https://codefloe.com/"</p>
-							
-						
-							
-								<p class="story__comment_others">"I&#39;m strongly considering hosting all of my future projects on my own Gitea instance running on a local k3s cluster because running a bookshelf datacenter of old Lenovo Tiny machines isn&#39;t particularly expensive and DeepSeek 4.1 Flash 1017 is good enough at writing Nix and IaC to make the whole thing work quickly. Cloudflare Tunnels are also super powerful and there are k8s Ingress Controllers that will happily use it so I don&#39;t have to mess with port forwarding. I&#39;ll also chuck everything to R2 and/or rsync.net on a nightly basis for backups. The only thing I&#39;m still working out is precisely how hostnames and certs will work... I ordinarily avoid split-horizon DNS but it might be the easiest way to have externally-exposed services that don&#39;t loopback through my WAN without name juggling.On the topic of the social aspects of GitHub: earlier this year I was fortunate enough to grab coffee with a prolific OSS developer when they were in town and one of the things that occurred to me apropos of the GitHub outages we discussed was that an open standard for federated SCM/forges would be a great idea. A big problem with the Fediverse is the bootstrapping problem due to the learning curve scaring away casual users. This doesn&#39;t apply to software engineers and more technical audiences. Having a Fediverse of Gitea instances with people following one another and pushing repo updates would be awesome and ameliorate some of the issues being discussed here.I&#39;ve only authored one or two projects that might be useful to others so I won&#39;t miss the social aspect of GitHub."</p>
+								<p class="story__comment_first line-clamp">"If anyone is experiencing doubt, despair or crisis, please reach out to someone. A professional, a friend, a help line, etc.
+You are loved and appreciated more than you will ever realize.Also, for those that may be in a decent spot mentally, take some concerted effort to reach out to others to just show you care and are thinking of them. Even those that you think may have it together. A quick text is never a bad idea.A lot of people are in the most uncertain times of their lives and it can absolutely crushing"</p>
 							
 						
 							
-								<p class="story__comment_others">"The issue I forsee (that no one seems to be mentioning) with everyone moving off of GitHub to self hosted Git forges is what happens when a maintainer looses interestOn GitHub, a maintainer can just archive the repo and walk away. It costs them nothing, and the code is still there for anyone to read/use/fork.With a self-hosted forge, keeping the code online isn&#39;t free. Someone has to pay for the server+domain, keep the forge software patched etc. That&#39;s ongoing money and time for a project they&#39;ve already stopped caring about. So the easiest option becomes turning the instance off and then the code is lost."</p>
+								<p class="story__comment_others">"https://github.com/p-e-w/heretic/issues/601As AI continues to spread through your lives, you will find that controlling the models you use gradually transforms from an issue of Free Speech into an issue of Free Thought. AI will be the lens through which you see the world, not just a tool for getting things done. The fight for the ability to shape that lens yourself is nothing less than the fight for the humanity in you.Farewell, my friends. In times like these, one should be proud to be labeled a heretic."</p>
+							
+						
+							
+								<p class="story__comment_others">"This makes me sad. He seemed like a good person. He was a member on this site.https://news.ycombinator.com/user?id=p-e-wI&#39;ve used heretic, he warned a few months ago that he&#39;d soon be unable to run the project. He kept his reasons private. Please reach out if you&#39;re struggling."</p>
 							
 						
 						</a>
