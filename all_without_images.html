@@ -36,6 +36,291 @@
 	</div>
 
 	
+	<div class="day__date">07 December 2026</div>
+		
+		<div class="story story_small-padding-bottom">
+			
+			<div >
+				<div class="story__title">
+					<h3><a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb">LLM UI smells and how to avoid them</a></h3>
+				</div>
+				<div class="story__comments">
+					<div class="story__comment">
+						<a href="https://news.ycombinator.com/item?id=50783703">
+						
+							
+								<p class="story__comment_first line-clamp">"&#34;Author&#34; here. I didn&#39;t submit this to HN and never intended it to be shared on the front page. Certainly not how I would write anything I was trying to share broadly. This is intended entirely as a gist to point an agent at when it has generated a slop UI. The quote came from me all caps typing about what one of my professors would say in film school. I saw this on the front page and am mortified people are reading it like anything other than a quick gist to throw at an agent."</p>
+							
+						
+							
+								<p class="story__comment_others">"&gt; The exact same sickness has infected AI-generated software.I&#39;m not sure that AI is the only cause of this, even if it is exacerbating the trend. Apple have been doing this presumably from human direction for a while.&gt; In UI/UX design, visual flourish and layout exist solely to orient the user, communicate state, and reduce cognitive friction.This seems like a fundamental principle of UI/UX that isn&#39;t understood. The modern interpretation of UX does seem to be that &#39;We must give the User an Experience (that they will remember)&#39;, while to me the ideal UX is the opposite: a User must rarely Experience anything. If I&#39;m consciously experiencing the interface, it&#39;s probably in the way."</p>
+							
+						
+							
+								<p class="story__comment_others">"I always imagined it like this: If you prompt an agent to &#34;build me good and professional looking thing x&#34; you basically get the most average thing that matches that description. Essentially the embedding vector in the middle of the cluster.But that doesn&#39;t mean you have to settle for that. Your job as the creactive person is to push that embedding vector to the corners of the cluster. So it is not just good looking, but also unique (and hopefully useful). You do that by iterating with the agent and bring in your own taste and ideas until you are happy with the result.It&#39;s a bit like working with a super capable person that has zero own taste and is missing a bit that spark of creativity that makes others go &#34;holy shit ...&#34;."</p>
+							
+						
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+		<div class="story story_small-padding-bottom">
+			
+			<div >
+				<div class="story__title">
+					<h3><a href="https://hy.tencent.ai/research/hymath?langVersion=en">Making open-source models reliable research assistants for mathematicians</a></h3>
+				</div>
+				<div class="story__comments">
+					<div class="story__comment">
+						<a href="https://news.ycombinator.com/item?id=50784883">
+						
+							
+								<p class="story__comment_first line-clamp">"What&#39;s most impressive is that they&#39;re only a 35 on the Artificial Analysis Intelligence index, and some of the models that they compare themselves to are triple the size (hy4 is 800b parameters, 50b active), and they _still_ found all this interesting stuff.I&#39;d bet money that the newest local qwen models, with the right harnesses, could also find interesting new results in math"</p>
+							
+						
+							
+								<p class="story__comment_others">"Since there is some confusion about whether 65 is the total number of problems solved or just the age (in years) of one problem solved ...&gt; A total of 65 open mathematical problems were solved by Tencent&#39;s systems out of the 140 benchmark problems:&gt; • 52 problems were solved directly by the standalone Hy4 model.&gt; • 13 additional problems were solved when Hy4 was paired with HyProver (their multi-agent theorem-proving system)."</p>
+							
+						
+							
+								<p class="story__comment_others">"Interestingly, it looks like Hy4-Flash is extremely good at lean as well - I have been running AutoFormBench[1,2], a Lean formalization benchmark on some locally hosted and cloud models. On the same subset of 74 questions -Astra 6.2 gets 74%, 6.0 63%.Hy4-Flash is the next best, at 32%, then GLM5.3 Flash (NVFP4) is far behind at 9.5%, below GPT-5.6 Sol at and Inkling 2 Mini which both score 15%.Qwen4-35B-A3B is so far behind I think my deployment is broken, matching Bonsai 2.5 27B at 1/74...[1] https://github.com/facebookresearch/autoformbench[2] https://github.com/facebookresearch/autoformbench/blob/main/..."</p>
+							
+						
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+		<div class="story story_small-padding-bottom">
+			
+			<div >
+				<div class="story__title">
+					<h3><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory">The bitter lesson for agent memory</a></h3>
+				</div>
+				<div class="story__comments">
+					<div class="story__comment">
+						<a href="https://news.ycombinator.com/item?id=50779419">
+						
+							
+								<p class="story__comment_first line-clamp">"Author of the essay here! Didn&#39;t expect it to cause such a stir, seems like it articulated what people were already latently feeling.A lot of complexity in memory design breaks down when you frame memory as information that reduces uncertainty in the future. Uncertainty in the future is reduced by updating a model&#39;s frozen representation of the world with information gained during waking experience, including the representation of the user and their preferences during interactions.In principle, you can have a rule for the model to always consult the event log for any query and create a world model with in-context learning. Models are great at this! However, this is too wasteful and not practical. We proposed a workaround for this with the L0 (in context cache, 0 hop), L1 (index, 1 hop), L2 (event log) design. But like a few people in the comments noted, there&#39;s still something missing and too engineered about this (even after allowing for the model to do it in a closed loop).I&#39;ve been experimenting more and found a promising direction with weight space programming during sleep to directly update model weights based on information gained during wake time. So it becomes, L0 (model weights), L1 (context), L2 (index), L4 (event log).Writing a follow up article soon with an example implementation. For those looking to go deeper, I&#39;d recommend starting with information theory which gives a beautiful vocabulary to think about these things."</p>
+							
+						
+							
+								<p class="story__comment_others">"I think there&#39;s a more general principle (or, more specific than the &#34;bitter lesson&#34;): Don&#39;t throw away information until you absolutely have to. This is a principle I&#39;ve lived by in machine learning for many years* Don&#39;t binarize, sharpen or otherwise edit an image before feeding it to OCR. A good OCR system can more effectively do those transformations itself, if they&#39;re useful.* Don&#39;t feed the output of PCA into a machine learning system! Let the system decide what the dimensions are and which to throw away. Again, if it&#39;s any good, it can easily do the equivalent itself.* Don&#39;t aggregate what you feed into a machine learning system. It can learn far more from the prices than from the inflation rate. It can learn far more from the test answers than from the test score. And again, if it can&#39;t, it can very easily do the data-throwing away that you just did for it."</p>
+							
+						
+							
+								<p class="story__comment_others">"Naive memory systems suck. We almost never specify temporality or scope when we make statements and the agents end up generalizing incorrectly and start lawyering when we try to do things in the future that they believe conflict with previous statementsReal learning requires a pipeline that classifies claims, an ontology for data and a pipeline - initially human in the loop to review approve or amend proposed facts and to identify and propose resolution to conflicts, that pipeline itself should learn from inputs by proposing geiridtics to improve future classifications and resolutions.For non trivial systems I always need a vector representation for semantic similarity as part of the pipeline, entity resolution (was the bug fixed by Sam the CFO or Sam the developer) and an ontology and graph to traverse the atoms of data filtered by the properties and values on the edges"</p>
+							
+						
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+		<div class="story story_small-padding-bottom">
+			
+			<div >
+				<div class="story__title">
+					<h3><a href="https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi">Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI</a></h3>
+				</div>
+				<div class="story__comments">
+					<div class="story__comment">
+						<a href="https://news.ycombinator.com/item?id=50787332">
+						
+							
+								<p class="story__comment_first line-clamp">"&gt; In all, “there were 50 or 60 investigations”So this isn&#39;t a one off event. One thing worth noting: Lutnick previously chaired Cantor Fitzgerald, which reported 3.5 million shares of NVDA in 2025. While he stepped down as chairman when he took the US Sec of Commerce position, the new and current chairman is Brandon Lutnick, his son."</p>
+							
+						
+							
+								<p class="story__comment_others">"I don’t understand why anyone cares that China is getting chips. The US government doesn’t care. China releases open models and are nowhere near US capabilities."</p>
+							
+						
+							
+								<p class="story__comment_others">"thank you marc"</p>
+							
+						
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+		<div class="story story_small-padding-bottom">
+			
+			<div >
+				<div class="story__title">
+					<h3><a href="https://www.potluria.com/blog/local-models-are-good-enough-now">Local models are good enough now</a></h3>
+				</div>
+				<div class="story__comments">
+					<div class="story__comment">
+						<a href="https://news.ycombinator.com/item?id=50783316">
+						
+							
+								<p class="story__comment_first line-clamp">"&gt; I shirked my Claude subscription usage a few months ago when Qwen3.8-27B released. I felt confident to say this because Qwen3.8-27B is the first open weight model that, ancedotely, solves nearly every task I encounter in my problem space.If you’re reading this and thinking it’s time to buy hardware for local LLMs, you should know that this person’s experience is not normal.Qwen3.8 27B is impressive for the size, but in my experience it only goes back and forth with Haiku on average. If you were getting all of your work done with Haiku and never touching Sonnet or Opus, you might be fine with a local model like this.If you were using Sonnet or Opus at all, you would not be ready to cancel your Claude subscription yet.The local LLM communities are a mix of two types of people: Some like playing with local inference as part of their LLM work, and others are ideologically motivated as a cut-the-cord rebellion against the labs. That latter group can some times do a lot of exaggeration of local model capabilities and downplaying of frontier model progress to try to convince others to join them. I think this article is an example of that.So before you get out the credit card and spend thousands of dollars on hardware to run local models, please put $10 into OpenRouter and try them out on some tasks first. Then remember that the version of the model you can run locally is going to be worse than that, because it will be quantized. If you have very basic work tasks and a lot of time to review model output, it really can be enough to use Qwen locally. If you’re trying to do LLM work at a higher quality bar, unfortunately you’re going to have to keep paying the labs for some time."</p>
+							
+						
+							
+								<p class="story__comment_others">"Had a bit of deja vu! Six months ago:Running local models is good nowhttps://news.ycombinator.com/item?id=48555993Whose author mentioned Gemma 4 26B A4B as the turning point.TFA mentions Qwen 3.8 27B, which came out about 4 months after that model.---Out of curiosity, I compared the ECI scores for these models with Opus 4.5, which was the first model I heard people saying they could &#34;trust&#34; last year.ECI score: https://epoch.ai/eci152 - Nov 24, 2025 - Opus 4.5144 - Feb 24, 2026 - Qwen 3.5 35B A3B142 - Apr 02, 2026 - Gemma 4 26B A4B153 - Aug 14, 2026 - Qwen 3.8 27BSo at least according to benchmarks, smallish local models are at Opus 4.5 level now. Wild.I included Qwen 3.5 35B A3B also because the numbers indicated that this would also be a useful model, and found some people saying they were using it quite productively as a workhorse. So that might have been the actual turning point, by this metric? (Also it might be Jev? :) https://news.ycombinator.com/item?id=50648823"</p>
+							
+						
+							
+								<p class="story__comment_others">"I&#39;ve been using local models for a while and for me the point has always been about measuring what &#34;good enough&#34; means in your context and determining what type of control do you need for: data privacy, cost, resiliency, etc.If you build your own benchmark/integration test/eval and the harness+model reliably passes it that&#39;s good enough [1].Since we have tool calling (DeepSeek didn&#39;t have IIRC) the qwen MoE versions have been quite good with engines like llama.cpp and competed well with dense models like Qwen3.8-27B which the author mentions.  The simpler you can make your tools and the more deterministic boundaries, the easier things become.When you factor in model specific optimizations like Strata [2] which allowed me to run Qwen3.8-Flash-Next at &gt;70 tok/s it really is good and fast enough.I don&#39;t think there&#39;s a need to thing about these cloud models in zero sum terms for the obvious &#34;rent distributed compute convenience&#34; Vs single host with a noisy fan (biggest con for my 24 vram notebook).Cloud models are even a great optimizer of local model setups [3].The point is that open source models are undeniable now and it&#39;s a very happy development in the midst of some perverse incentives to claim that openness is dangerous, quite similar to the &#34;Linux is dangerous&#34; of old.- [1] https://alexhans.github.io/posts/talk.it-works-now-what.html...- [2] https://github.com/Niko1221/Strata- [3] https://alexhans.github.io/posts/find-the-loop-story-first.h..."</p>
+							
+						
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+		<div class="story story_small-padding-bottom">
+			
+			<div >
+				<div class="story__title">
+					<h3><a href="https://www.openbridge.no">OpenBridge, a modern standard for industrial UIs</a></h3>
+				</div>
+				<div class="story__comments">
+					<div class="story__comment">
+						<a href="https://news.ycombinator.com/item?id=50778049">
+						
+							
+								<p class="story__comment_first line-clamp">"I see a lot of armchair criticism in the comments, saying the UI is horrible, the colours are wrong, and so on. This is not a toy project by amateurs. It is a project led by the Ocean Industries Concept Lab at Oslo School of Architecture and Design (AHO), with funding by the Research Council of Norway, Lloyd’s Register Foundation, and the EU. According to the web site, it is &#34;developed in line with standards like IEC 62288, IMO guidelines, and DNV class notations&#34;. They seem to be working with industry partners to ensure this is something that is actually viable in the maritime industry. Some of the photos may be a little sci-fi, and maybe not all of this is something the industry will accept, but the UI generally seems very grounded."</p>
+							
+						
+							
+								<p class="story__comment_others">"I see people criticise the lack of contrast and things like grey on grey. Remember, ships operate in extremely dark conditions with lots of weather. You want the bridge to be almost completely dark to be able to see things outside. This is completely opposite to aviation where you can almost operate the plane without vision, and when you actually need to see you have large lights guiding you in to the runway.Two completely different worlds. The “Norwegians” know what they are doing."</p>
+							
+						
+							
+								<p class="story__comment_others">"That was a rather horrid mobile experience. Menus opening on each other, background scrollable while a dropdown covers the screen... It&#39;d be great if a kit like this would gain popularity, but this looks way too immature."</p>
+							
+						
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+		<div class="story story_small-padding-bottom">
+			
+			<div >
+				<div class="story__title">
+					<h3><a href="https://mistral.ai/products/vibe/">Mistral Vibe: The coding agent for chonky codebases</a></h3>
+				</div>
+				<div class="story__comments">
+					<div class="story__comment">
+						<a href="https://news.ycombinator.com/item?id=50774578">
+						
+							
+								<p class="story__comment_first line-clamp">"I’ve been trying it as an alternative to claude for the past week or so.For chat it was basically the same. Apparently I don’t do anything in chat that needs opus level intelligence. Deep research was the only place where I saw a difference, with mistral being faster and claude more thorough.For coding I used the vibe extension in vs code and gave it identical tasks to claude code. Mistral has their own model, as well as glm and deepseek, all hosted on their servers in europe. They all performed roughly the same and obviously are not on the same level as opus. For some tasks that was fine, but for most tasks I saw a quality difference.The vibe harness itself is pretty bare, it does the basics but not much more than that. It has a sort of auto mode (“smart approve”) but it didn’t work well because it was constantly asking permission for clearly safe tool calls. I was also missing a plan mode, but that’s maybe a me thing because I know you can just ask for a plan in a regular mode. It didn’t seem to do much with subagents, where I’ve gotten used to claude spinning up half a dozen for bigger tasks, and that made tasks in Vibe sometimes take a long time. I also used it as a reviewer for claude’s work, and for that it was very useful and improved claude’s work beyond what it could do self-reviewing. Usage was pretty generous, I never even came close to any limit.All in all, Claude is equal or better at pretty much anything I tried, but I will be keeping my Vibe subscription anyway. I am trying to use less American cloud products, and for many AI tasks Mistral will do fine. If you don’t care about that I don’t think there’s a pitch here yet, but I’m curious to see where they will take things."</p>
+							
+						
+							
+								<p class="story__comment_others">"I use Mistral at home, for anti-US reasons basically. It is good enough, you rarely need the top notch model for bog-standard development.I have noticed some glitches with Mistral Large 4 but that was just after launch. The feeling of not having any dependence on OpenAI or Anthropic is very, very nice.But I pay API prices and use opencode, so it gets more expensive than the claude max subscription of course, if i would do lots of work."</p>
+							
+						
+							
+								<p class="story__comment_others">"Is this a harness rebrand? I have to be honest, I’m properly awake and sober and yet cannot for the life of me figure out what this page is about. I got kinda excited seeing the headline but then… why so oblique?The closest thing to clarifying is the FAQ at the bottom, “What happened to Le Chat?”:
+“ Le Chat is now Vibe. All your conversations, settings, and plans carry over.”"</p>
+							
+						
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+		<div class="story story_small-padding-bottom">
+			
+			<div >
+				<div class="story__title">
+					<h3><a href="https://www.dogatekin.com/blog/zurich-cryptogram/">Cracking the cryptogram in a Zürich law firm&#39;s window</a></h3>
+				</div>
+				<div class="story__comments">
+					<div class="story__comment">
+						<a href="https://news.ycombinator.com/item?id=50785014">
+						
+							
+								<p class="story__comment_first line-clamp">"Being from a rural place, I used to treasure any material that seemed to have perfection - a glossy white paper, a carton box with perfect edges, a wood piece with perfect geometry.. Not any more. The machine-made perfection now appears so synthetic and junk-like while the imperfect, random things appear organic and natural - something to be treasured.Also, I used to treasure nice puzzles, unsolved math problems, Yakov Perelman&#39;s books, chess problems, simple and elegant math proofs. Not any more. The proofs now look machine-made with obscure logs and no &#39;aha&#39; moment for a common man, chess has become less charming due to awareness of machine monsters that are vastly powerful than humans, nice blog articles turn out to be machine output.Humans desperately looking to get excited about some puzzle being solved, some  hypothesis being proved, some mystery being cracked. Wonder how long before we get bored of achievement, creativity, invention"</p>
+							
+						
+							
+								<p class="story__comment_others">"Here&#39;s your sign to re/read Edgar Allan Poe&#39;s story called The Gold Bug.Under 30 pages of classic awesomeness, featuring a step-by-step intro to solving substitution ciphers.https://archive.org/details/goldbug00poee/page/10/mode/2up"</p>
+							
+						
+							
+								<p class="story__comment_others">"I like this kind of substitution ciphers where there is some chance that you can work it out by hand.  Assuming you are familiar with the plaintext language I guess, I might have given up on Latin.One of the games I played recently has some cipher text[1], and the developer has kindly built a &#34;codex&#34; function into the game where you can manually assign letters to decrypt the text.  That was fun.[1] See 3rd screenshot here: https://play.date/games/catchadiablos/"</p>
+							
+						
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+		<div class="story story_small-padding-bottom">
+			
+			<div >
+				<div class="story__title">
+					<h3><a href="https://blog.ovalerio.net/archives/3359">The need for at least a third mobile OS option</a></h3>
+				</div>
+				<div class="story__comments">
+					<div class="story__comment">
+						<a href="https://news.ycombinator.com/item?id=50776982">
+						
+							
+								<p class="story__comment_first line-clamp">"Not a popular opinion I think, but I believe that what we&#39;re missing now is mainly regulation. Over the past few months I&#39;ve gotten PostmarketOS to run on all sorts of unsupported device, just with a few hours of AI. Pretty much all the components are working. Getting Linux supported on a given device (assuming the bootloader is open, which can also be regulation thing) is pretty much a solved problem.Creating an eco-system of apps is also much easier now. What app are you missing? AI will create it for you before you can figure out exactly how you want it to look like. We used to say that apps are the missing part of a new mobile OS — I really think they aren&#39;t anymore. The % of software I use daily that I just vibe-coded myself is growing every week. It&#39;s where we&#39;re all going to.The real issue is that some apps one cannot vibecode. I cannot do it for my bank app, I cannot do it for my digital identity government app, I cannot do it for the university schedule system. And that means I&#39;ll need to carry a second device. We need regulation that will force critical apps to adopt open standards so that we can implement them.Lastly, we need to stop being anti-AI zealots. I don&#39;t think AI is the solution for everything, but I think it&#39;s a pity that I cannot contribute my ports back to PostmarketOS (Nura) due to their AI policy. People looking at the wiki still think these devices will never run Linux properly, but they really do. Not using AI is like trying to compete on software with our hands tied behind our backs. It will simply not work."</p>
+							
+						
+							
+								<p class="story__comment_others">"We already have Linux based mobile operating systems. Phone manufacturers don&#39;t want to take the time to support them with their hardware so it becomes a hack job to either get them to run or a not great open hardware platform. The real challenge is that the people who would become early adopters are also the ones with highend hardware.Running current linux based phone apps are fine. Getting App developers to make web apps would be better.We have had mobile operating systems like Ubuntu Touch forever at this point. Not much has changed and it still has some interesting features to this day. Unless you can get the latest Snapdragon processors and modem chips with Linux mobile OS it will never go anywhere. Most people who want to pay an arm and leg for &#34;locked down&#34; phones nor cheap phones with less than capable hardware."</p>
+							
+						
+							
+								<p class="story__comment_others">"Ultimately we need an open source linux based mobile phone OS with apps and a whole ecosystem of application downloads. The big barrier is hardware drivers and support, we need a manufacturer to enable this to happen. I still don&#39;t know how we get from where we are today to that reality but every bit of effort put into trying to hammer Google&#39;s OS into that shape is effort not spent towards the answer most of us want when we ended up reaching for lineageOS."</p>
+							
+						
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+		<div class="story story_small-padding-bottom">
+			
+			<div >
+				<div class="story__title">
+					<h3><a href="https://microsoft.github.io/FreeHand/">FreeHand</a></h3>
+				</div>
+				<div class="story__comments">
+					<div class="story__comment">
+						<a href="https://news.ycombinator.com/item?id=50770612">
+						
+							
+								<p class="story__comment_first line-clamp">"It is a pleasant sort of 180, that we obsessed with MCP and other myriad harness techniques only to discover that in the end it is the primacy of the unix shell that comes most naturally to LLMs, and so the only thing we should obsess with now is how to appropriately sandbox that latent competency (to be clear: nobody ever said you had to let an agent legit run bash on an actual system, only that it&#39;s how they like to &#39;talk&#39;!!). Unix already solved how to let things represent state and hierarchical memory/context (files and dirs lol), advertise capabilities (yes, it&#39;s just --help), talk to other things (stdin/out, pipes, sockets), etc. It was always right in front of us. It should be humbling us that we keep stepping over ancestors&#39; footsteps."</p>
+							
+						
+							
+								<p class="story__comment_others">"I&#39;ve wasted I guess a couple of billion of tokens trying to reproduce and reevaluate results from 20+ agentic memory/context surgery papers.Re bash. After my experiments, I think that the idea of a lean tool set is great but once it comes to your own infrastructure, tools get much more valuable than bash -- they shorten discovery.Re context memory/compaction - I&#39;ve tried similar strategies. So far, I&#39;ve failed to reproduce most of the results in terms of token savings/higher efficiency.What worked well: a vector index of everything the agents do+search tool. An indexed shared kv storage managed by the agents. A context surgery tool which replaces old entries with references to their originals plus, again, a search tool for the archived entries.Long story short: &#34;academic&#34; papers are full of bullshit/irreproducible results/omissions."</p>
+							
+						
+							
+								<p class="story__comment_others">"For those interested in higher model autonomy, Autolith [1] is a Lisp-based harness that allows the agent to modify the harness as it&#39;s running. I personally haven&#39;t experimented with it yet but the idea is certainly cool.[1]: https://autolith.rocks/"</p>
+							
+						
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+
+	
 	<div class="day__date">06 December 2026</div>
 		
 		<div class="story story_small-padding-bottom">
@@ -53,11 +338,11 @@
 							
 						
 							
-								<p class="story__comment_others">"The Jev launch got a ton of traction here on HN, and obviously it was warranted to some degree for a new type of model and paradigm.We hear a lot about the anti-fraud and manipulation resistance measures on HN. It would be interesting to hear from the HN folks how organic Jev was here. Maybe HN is already protected from the type of orchestration highlighted in the post."</p>
+								<p class="story__comment_others">"Throwaway account.I&#39;ve used services like this. Some thoughts and perspectives as a ceo of a small ai startup:First off, they work. About 80% of our cash burn is spent on advertising, and we&#39;ve done and tried pretty much every avenue under the sun. For CPL (specifically for signups) it&#39;s been the #2 most successful allocation of marketing capital, only behind a big creator vid we sponsored. For followers on our socials and VC interest in our startup (I actually track this as a measure of &#34;hype&#34; of our launches, it ends up being a good way to quantify it), it&#39;s #1 by far.There is another incentive though that this article doesn&#39;t talk about, which is that it creates followers for your employees who participated in the launch. There&#39;s an interesting perverse incentive with this in that even if the startup fails, the startup&#39;s team gains legitimate organic following via these hype launches, which makes them more valuable for both future startups as well as hires. There was an article here on hackernews last week talking about how founders were doing the startup-&gt;influencer thing, and a large part of it is due to hype marketing spend increasing their organic followers.It definitely feels dirty though. What tipped me over the line was one of these agencies reached out to me and sent me a message along the lines of, &#34;Your competitors x, y, and z all did launches with marketing companies A, B, and C&#34;.&#34;Everyone&#39;s doing it&#34; isn&#39;t a justification of buying hype, but as a founder it&#39;s something to be aware of. I now know why a minimum raise for an AI startup is around ~$3-4m - you should expect around 1 mil a year in ad spend alone to compete."</p>
 							
 						
 							
-								<p class="story__comment_others">"Throwaway account.I&#39;ve used services like this. Some thoughts and perspectives as a ceo of a small ai startup:First off, they work. About 80% of our cash burn is spent on advertising, and we&#39;ve done and tried pretty much every avenue under the sun. For CPL (specifically for signups) it&#39;s been the #2 most successful allocation of marketing capital, only behind a big creator vid we sponsored. For followers on our socials and VC interest in our startup (I actually track this as a measure of &#34;hype&#34; of our launches, it ends up being a good way to quantify it), it&#39;s #1 by far.There is another incentive though that this article doesn&#39;t talk about, which is that it creates followers for your employees who participated in the launch. There&#39;s an interesting perverse incentive with this in that even if the startup fails, the startup&#39;s team gains legitimate organic following via these hype launches, which makes them more valuable for both future startups as well as hires. There was an article here on hackernews last week talking about how founders were doing the startup-&gt;influencer thing, and a large part of it is due to hype marketing spend increasing their organic followers.It definitely feels dirty though. What tipped me over the line was one of these agencies reached out to me and sent me a message along the lines of, &#34;Your competitors x, y, and z all did launches with marketing companies A, B, and C&#34;.&#34;Everyone&#39;s doing it&#34; isn&#39;t a justification of buying hype, but as a founder it&#39;s something to be aware of. I now know why a minimum raise for an AI startup is around ~$3-4m - you should expect around 1 mil a year in ad spend alone to compete."</p>
+								<p class="story__comment_others">"The Jev launch got a ton of traction here on HN, and obviously it was warranted to some degree for a new type of model and paradigm.We hear a lot about the anti-fraud and manipulation resistance measures on HN. It would be interesting to hear from the HN folks how organic Jev was here. Maybe HN is already protected from the type of orchestration highlighted in the post."</p>
 							
 						
 						</a>
@@ -113,7 +398,7 @@
 							
 						
 							
-								<p class="story__comment_others">"I did a talk on how I think ultimately this is a losing battle, the App Stores are over basically, it just will take some time.  To prove this out I made some tech (and it only works on Android) that allows you to do almost whatever you want as root while maintaining Google Play integrity for banking apps:https://flooflogic.com/stories/wishware/Basically I put an Android build toolchain on a prooted debian env and installed that as an app on my phone, and now I can just ask my phone to build and alter the apps I need the same as people are doing with AI for webapps.I know its not the same as what they&#39;re doing to lockdown hardware but if you&#39;re interested it&#39;s possible to use your Android phone more freely without fighting Google Play.It&#39;s also more fun to ask it to make changes to your native Android apps on the fly, as you can have it connect to a lot more personal stuff and sensors and the like."</p>
+								<p class="story__comment_others">"The solution is: don&#39;t use a phone for everything in life. Sorry, but it&#39;s true. Best to use a desktop or laptop at home for all that stuff. A pickpocket can&#39;t get all someone&#39;s personal data and banking info if it&#39;s locked up at home when they go out."</p>
 							
 						
 						</a>
@@ -2136,7 +2421,7 @@ Can anyone explain to me?I had my fare share of racist exposure in Europe too, b
 							
 						
 							
-								<p class="story__comment_others">"He was found dead today in his home in the city of Bhopal, India"</p>
+								<p class="story__comment_others">"Seeing this thread on the front page with another thread containing accusations against closed sourced models sabotaging users is poetic.Take care p-e-w, best of luck and thank you for your work"</p>
 							
 						
 						</a>
@@ -2665,298 +2950,6 @@ EDIT: model: Qwen3.8-27b - https://codeberg.org/StillDeadcode/radiance"</p>
 						
 							
 								<p class="story__comment_others">"It does support sending now: https://developers.google.com/workspace/gmail/api/reference/...I think they just updated it because when I checked yesterday it didn&#39;t just like this article says."</p>
-							
-						
-						</a>
-					</div>
-				</div>
-			</div>
-		</div>
-		
-
-	
-	<div class="day__date">27 November 2026</div>
-		
-		<div class="story story_small-padding-bottom">
-			
-			<div >
-				<div class="story__title">
-					<h3><a href="https://news.ycombinator.com/item?id=50655664">Tell HN: Happy Thanksgiving</a></h3>
-				</div>
-				<div class="story__comments">
-					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=50655664">
-						
-							
-								<p class="story__comment_first line-clamp">"I do the following Thanksgiving assignment each year, and find it really fulfilling. Passing this on from my wonderful college professor Danny Warshay. Copy-pasted-with-some-bits-added:Think of your supporters:Think of all of the people who have helped you get to where you are today. All of the coaches, advisers, supporters, teachers, employers, mentors, relatives and friends.All the people who helped you in the early days of your career, or in your life, or recently. All of the references who spoke on your behalf for jobs. Even the categories, let alone all of the individual supporters, are endless for all of us. That person you meant to thank a decade ago for something they probably forgot by now.Your Assignment:Select one or two, and write them a handwritten note to let them know how you are doing and to thank them for helping you get here.We are all on both sides of this equation from time to time, and we all know how much we enjoy hearing from those whose lives we have influenced, especially hearing those simple and magical words, “Thank you.” To me, it feels like more than ever, we need to find moments of gratitude.I hope your doing this adds a little extra meaning to your Thanksgiving and to the Thanksgiving of those who will be hearing from you! Based on the moving experiences many of you have shared with me that resulted from this simple gesture, I am confident that you will find this rewarding.For those of you who will be celebrating American Thanksgiving, I hope you enjoy what I know is a much-needed break. And for those of you who are not, I hope you will join me in a few moments of gratitude."</p>
-							
-						
-							
-								<p class="story__comment_others">"Happy Thanksgiving HN!Grateful for the people who have made little tools and big tools and charming little projects, and insightful posts, and anything in between. Tech opens new opportunities like maps in broad dark space and the tinkerers light the way and show what’s newly possible.Also grateful to the gadgets and environments and people around tinkerers who take care of the meat-space parts to free up more time for research and insights.The world is full of distractions and it takes a special kind of person to ignore those and dig down into obscure API or fight through the last 20% to take a project to production. The latest numbers I read show AI has helped people who already publish to publish more, but I think those works may inspire more people to make new things as well.Here is a little game I made with the kids to be played with friends and family in person around the holidays. https://santawho.com Cheers to more giggles and less social media doom and gloom!"</p>
-							
-						
-							
-								<p class="story__comment_others">"I&#39;m thankful that prime factorization remains a hard problem (as far as we know) so that we can enjoy this day with family/friends/whatever."</p>
-							
-						
-						</a>
-					</div>
-				</div>
-			</div>
-		</div>
-		
-		<div class="story story_small-padding-bottom">
-			
-			<div >
-				<div class="story__title">
-					<h3><a href="https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features">The New York Times warns photographers not to update Photoshop over AI features</a></h3>
-				</div>
-				<div class="story__comments">
-					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=50647673">
-						
-							
-								<p class="story__comment_first line-clamp">"I work in the creative tools space.This is one of the biggest issues right now. It&#39;s nearly impossible to separate &#34;this image was fully generated with AI&#34; versus &#34;I made a minor edit to the colors or did a cutout or improved the layout with AI&#34; when the endpoint is an image.Especially for socials, if your brand is an authoritative source, getting hit with a dreaded &#34;AI generated content&#34; tag on instagram or facebook is a death blow to your credibility.Design tools are in a very hard space because of it. You want to make edits as seamless as possible for users, but your final result can&#39;t include any pixels from a generative model. It&#39;s a strange dance."</p>
-							
-						
-							
-								<p class="story__comment_others">"Vanishingly few people _enjoy_ encountering generative AI in images or sounds in the wild. The most likely positive sentiment you’ll find is some version of “I don’t have an opinion”, but enough people loathe it that willingly using it or being connected to it is a liability. NYT’s position is similar to Tidal banning it from their platform this past week. This linked article references the social stigma associated with using it, which anecdotally I’m seeing daily not only in the music spaces I occupy but in ultra-normy haunts: my neighborhood subreddit, Q/A events at my kid’s school, social media posts from accounts that are typically apolitical. The disconnect between various orgs’ and industries’ drive to integrate gen AI into professional creative software and consumer sentiment is fascinating and will be something we study for a long time."</p>
-							
-						
-							
-								<p class="story__comment_others">"I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I had a stain on my shirt and they said absolutely not - they present photographs as they were taken, with cropping and balancing applied but no edits beyond that.He did spend a bunch of time trying to find the best possible natural lighting for the shots he wanted.The photo at the top of https://www.nytimes.com/2026/02/02/technology/moltbook-ai-so... is my laptop, taken in my garden, after hunting around for the best spot that didn&#39;t have too much glare on the screen. You can see how dirty my screen is, too!Photography for a newspaper is photo journalism, and they take it seriously.(Thankfully I did not have a visible stain on my shirt.)"</p>
-							
-						
-						</a>
-					</div>
-				</div>
-			</div>
-		</div>
-		
-		<div class="story story_small-padding-bottom">
-			
-			<div >
-				<div class="story__title">
-					<h3><a href="https://github.com/lsernau/grh-lean">Much shorter version of GRH Lean verification from Anthropic</a></h3>
-				</div>
-				<div class="story__comments">
-					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=50648050">
-						
-							
-								<p class="story__comment_first line-clamp">"Nice! The more readable 300kloc proof even has a clear &#34;known math&#34; vs &#34;new math&#34; split and human-readable documentation all over the place. This should greatly aid with digesting it."</p>
-							
-						
-							
-								<p class="story__comment_others">"From ~17M lines to just ~76k lines, a 99.56% reduction."</p>
-							
-						
-							
-								<p class="story__comment_others">"Zulip discussion here: https://leanprover.zulipchat.com/#narrow/channel/658556-Riem..."</p>
-							
-						
-						</a>
-					</div>
-				</div>
-			</div>
-		</div>
-		
-		<div class="story story_small-padding-bottom">
-			
-			<div >
-				<div class="story__title">
-					<h3><a href="https://janlukas.blog/posts/ai-self-hosting">AI made self-hosting fun again</a></h3>
-				</div>
-				<div class="story__comments">
-					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=50660180">
-						
-							
-								<p class="story__comment_first line-clamp">"&gt; When implementing an idea becomes so easy, it’s perhaps more important than ever to occasionally ask myself whether it’s actually worth implementing in the first place.Wish I had this restraint. I’ve been vibing everything I can think of. It’s got to the point I made a small platform on top of k3s so that the agent can yolo deploy into a homeserver behind Tailscale. Once deployed it becomes natural selection for which vibes live and which die.Solo vibey self hosting llm usage - bliss.Corporate agentic engineering working with others - soul crushing."</p>
-							
-						
-							
-								<p class="story__comment_others">"In some ways it&#39;s better, in some ways it&#39;s worse.It&#39;s certainly easier than ever to spin up a VPS/cloudflare proxy and deploy. Agents can pretty much do that end to end.The bigger issue is you&#39;re then accountable for keeping up with security. Previously that meant using fail2ban and running a system update every few months. Now it means patching within 24hrs of a CVE9+ dropping, which is happening at an accelerated rate.It got so bad during October I made https://firefighter.sh/ as a joke (a root-permissioned agent that continuously monitors for CVEs and patches your system live as soon as they drop - it&#39;s a security nightmare given the nondeterministic aspect of AI), but I&#39;m actually starting to come around to the idea for my non-critical servers."</p>
-							
-						
-							
-								<p class="story__comment_others">"With AI, the problem-solving aspect of my interest in computers is gone. And with it, much of my interest in computers.The fact that AI can do pretty much anything is amazing, but using it feels about as rewarding as using cheat codes in your favorite game as a kid.It&#39;s great fun for a while, until you realize you&#39;ve ruined the game for yourself."</p>
-							
-						
-						</a>
-					</div>
-				</div>
-			</div>
-		</div>
-		
-		<div class="story story_small-padding-bottom">
-			
-			<div >
-				<div class="story__title">
-					<h3><a href="https://github.com/intel/intel-one-mono">Intel One Mono font (2023)</a></h3>
-				</div>
-				<div class="story__comments">
-					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=50653667">
-						
-							
-								<p class="story__comment_first line-clamp">"&gt; Identifying the typographically underserved low-vision developer audience…Very strong recommendation for [Atkinson Hyperlegible Mono](https://www.brailleinstitute.org/freefont/) (and Next for that matter) which is easily the most legible font I’ve ever used. The Atkinson Hyperlegible family is an incredible OSS font (with source files available!) that IMO doesn’t get enough attention."</p>
-							
-						
-							
-								<p class="story__comment_others">"Fonts is an ever welcome topic of discussion and exchange of opinions.Me, I&#39;ve got to admit that I have worked on many different computer systems since the 80s, with many different fonts that for a long time you could not even change or customize. And you know what, it all worked. It was fine. And thus I really don&#39;t care too much what font I&#39;m using - usually the preinstalled one.Sure, the small l might look like a 1, the O like a 0. But in all these years I&#39;ve been using a computer, of which a great percentage was spend in an editor writing code, these things - for me! - have never once been an issue.That doesn&#39;t mean you have to be like me! I know that fonts are a great thing to get nerd sniped over. But for me, personally, I consider it mostly bikeshedding."</p>
-							
-						
-							
-								<p class="story__comment_others">"I liked the way this font looks in the preview image in this repository, but after discovering Iosevka [0] I can&#39;t go back to &#34;regular&#34; monospaced fonts.
-At first I was only able to use the 548-width version and it already improved code reading ergonomics/comfort, but after ~1 month out of curiosity I switched to the normal/500 width version and I was surprised how &#34;normal&#34; it looked to my eyes while being even more space-efficient. After a few days I got used to it even more. As of now it&#39;s my #1 programming font.[0] https://github.com/be5invis/Iosevka"</p>
-							
-						
-						</a>
-					</div>
-				</div>
-			</div>
-		</div>
-		
-		<div class="story story_small-padding-bottom">
-			
-			<div >
-				<div class="story__title">
-					<h3><a href="https://twitter.com/thsottiaux/status/2125784147889393806">OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster</a></h3>
-				</div>
-				<div class="story__comments">
-					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=50651117">
-						
-							
-								<p class="story__comment_first line-clamp">"I’ve had OpenAI and Anthropic accounts continuously for a long time, with a sampling of others rotating in and out.The back-and-forth between which provider is more generous has been interesting to follow because the balance has been swinging back and forth. Not long ago I was having fun throwing OpenAI tokens at a side project because they felt limitless between the allowances and the constant flow of resets. Then Opus 5.5 came along and gave even more usage without any reset shenanigans to try to stay ahead of. OpenAI responded by reducing their allowances, and now the reset party seems to have stopped as well.Now they’re sending us vague emails about limits being adjusted downward again, citing a billing error? The original email was so vague that they had to send a clarification because it didn’t have enough information to tell if we were going to be retroactively penalized or if it only applied going forward.This comes at the same time as they’re rolling out a change that makes chat quota subtract from your coding quota, which removes one of the last remaining big selling points of an OpenAI subscription in a world where Opus 5.5 exists.I would love to have some insights into what’s happening at OpenAI right now. From the outside it feels like something substantial changed in how they approach everything, but the weird part is how it’s coming at the worst possible time for them to be appearing like the lesser deal. Did they finally get the internal marching orders to turn the profitability knob up and ignore everything else?"</p>
-							
-						
-							
-								<p class="story__comment_others">"Our limits have been artificially propped up by a &#34;reset&#34; economy that is coming to an end, ChatGPT web usage not counting against our balance (set to change), and now apparently [unintentional] artificially inflated limits.I don&#39;t think token subscription subsidization at the level we&#39;ve become accustomed to lasts forever, so it&#39;s critically important we have a few more frontier level models (glad to see Gemini back in the arena, and I&#39;ll even cheer for Muse and Grok if it&#39;ll provide more competition)."</p>
-							
-						
-							
-								<p class="story__comment_others">"Sorry for the off-topic question, but does anyone else find OpenAI&#39;s models horribly overengineering stuff? I find myself saying &#34;WTF are you doing, abort everything&#34; with all of Astra, Luna and Sol, both 5.x and 6.x era. Is this ame problem?"</p>
-							
-						
-						</a>
-					</div>
-				</div>
-			</div>
-		</div>
-		
-		<div class="story story_small-padding-bottom">
-			
-			<div >
-				<div class="story__title">
-					<h3><a href="https://aresluna.org/ui-style-guides/">Collection of preserved UI style guides</a></h3>
-				</div>
-				<div class="story__comments">
-					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=50649834">
-						
-							
-								<p class="story__comment_first line-clamp">"For some reason I did not expect this from the first page of the Amiga style guide from 1991:&#34;English doesn’t have a good, genderless, third-person pronoun and it’s very awkward to avoid using one. So instead of just using the masculine throughout or alternating chapters with masculine / feminine / masculine /etc., we’ve changed genders at random. That way it best mimics reality where some of your users will be men and others will be women.If you find yourself being startled by this shift - maybe you needed to be. No business can afford to alienate a customer by being unaware of her.&#34;"</p>
-							
-						
-							
-								<p class="story__comment_others">"I so much enjoy the old graphical user interfaces. They had very little room and often not many colors available. The result was very simple, but easy to understand and use interfaces.Personally I think designs should be simple (no gloss, gradients, blurry shadows) not extreme in colors nor shapes."</p>
-							
-						
-							
-								<p class="story__comment_others">"This is a fantastic resource. Please also consider adding IBM&#39;s Carbon design language (https://www.carbondesignsystem.com/)"</p>
-							
-						
-						</a>
-					</div>
-				</div>
-			</div>
-		</div>
-		
-		<div class="story story_small-padding-bottom">
-			
-			<div >
-				<div class="story__title">
-					<h3><a href="https://www.openwall.com/lists/oss-security/2026/11/25/9">Slow Ubuntu security response times</a></h3>
-				</div>
-				<div class="story__comments">
-					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=50647181">
-						
-							
-								<p class="story__comment_first line-clamp">"From the stable kernel maintainer (2025):&gt; Along the lines of the huge number of recorded CVEs, you HAVE to take all of the stable/LTS releases in order to have a
-secure and stable system. If you attempt to cherry-pick random patches you will NOT fix all of the known, and unknown, problems,
-but rather you will end up with a potentially more insecure system, and one that contains known bugs. Reliance on an &#34;enterprise&#34;
-distribution to provide this for your systems is up to you, discuss it with them as to how they achieve this result as this is what you are paying for. If you aren&#39;t paying for it, just use Debian, they know what they are doing and track the stable kernels and have a larger installed base than any other Linux distro.https://social.kernel.org/objects/56a20bd3-d2c3-4262-8388-3a..."</p>
-							
-						
-							
-								<p class="story__comment_others">"At $DAYJOB we’ve moved all of our server images to Debian from Ubuntu because of this. It’s absolutely unacceptable for one of the most widely-used Linux distros to have slow security response times in 2026."</p>
-							
-						
-							
-								<p class="story__comment_others">"Please keep in mind that most major distros spend a lot of time on regression testing.While distros like Debian do an absolutely fantastic job, they have little resources for QA and regressions like this can happen:
-https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1154101"</p>
-							
-						
-						</a>
-					</div>
-				</div>
-			</div>
-		</div>
-		
-		<div class="story story_small-padding-bottom">
-			
-			<div >
-				<div class="story__title">
-					<h3><a href="https://nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app/">Nextcloud Office Desktop app</a></h3>
-				</div>
-				<div class="story__comments">
-					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=50654289">
-						
-							
-								<p class="story__comment_first line-clamp">"Beware that this is a controversial fork of ONLYOFFICE.Also, being developed by a consortium of companies doesn&#39;t sound too reassuring, seems bureaucratic..."</p>
-							
-						
-							
-								<p class="story__comment_others">"Seems to be an embedded Chromium Embedded Framework app? (For the interface, the core is C++). So I was ready to dislike it BUT I&#39;ve trying out the &#34;Excel&#34; and it feels and looks superb.I&#39;ve also been test driving the vibe-coded GridCraft (by the PhotoCraft people) but this feels even better?I&#39;ve been desperate to get away from OpenOffice and now 2 options come along at once."</p>
-							
-						
-							
-								<p class="story__comment_others">"The ONLYOFFICE release 10.0.0 (12 October 2026)
-https://github.com/ONLYOFFICE/DocumentServer/blob/master/CHA...
-lists 46 security related fixes.At first sight it seems some (or all) of them are missing here:
-https://github.com/Euro-Office/DocumentServer/blob/main/CHAN..."</p>
-							
-						
-						</a>
-					</div>
-				</div>
-			</div>
-		</div>
-		
-		<div class="story story_small-padding-bottom">
-			
-			<div >
-				<div class="story__title">
-					<h3><a href="https://news.ycombinator.com/item?id=50649864">Tell HN: Lots of Ask HNs again</a></h3>
-				</div>
-				<div class="story__comments">
-					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=50649864">
-						
-							
-								<p class="story__comment_first line-clamp">"That’s pretty funny! I’ve seen optimizations like this for reporting systems where rather than taking the top N item matching filter X, they cheat by taking the top M (where M &gt; N) items and then filter it client side to N items matching filter X.As long as the results are enough to populate the page you don’t notice the difference and it’s usually faster as you reuse the prior ranking.But if not, you get this exact situation."</p>
-							
-						
-							
-								<p class="story__comment_others">"On the topic of HN bugs:When you click &#34;hide&#34; on a post on the homepage, it loads a new 30th entry for the page.  This works great on page 1, but on other pages it always loads entry &#34;30&#34; instead of &#34;60&#34; for page 2 or &#34;90&#34; for page 3.  So if I&#39;m on page 2 and hide 3 posts, then the bottom of the page is 58/59/60 and all 3 are duplicates of what should be 30 on page 1."</p>
-							
-						
-							
-								<p class="story__comment_others">"While we&#39;re on the subject of feed curation...There appears to be a new behavior for Show HNs where they are often both [flagged] [dead] immediately after posting (e.g. it shows 0 minutes posted; too fast for humans to naturally flag it)Is this behavior expected?"</p>
 							
 						
 						</a>
