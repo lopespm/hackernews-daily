@@ -33,28 +33,28 @@
 	</div>
 
 	
-	<div class="day__date">30 December 2026</div>
+	<div class="day__date">31 December 2026</div>
 		
 		<div class="story story_small-padding-bottom">
 			
 			<div >
 				<div class="story__title">
-					<h3><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Unauthorized exfiltration from a testing environment</a></h3>
+					<h3><a href="https://ladybird.org/posts/windows-alpha/">Ladybird is now available for Windows</a></h3>
 				</div>
 				<div class="story__comments">
 					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=51104011">
+						<a href="https://news.ycombinator.com/item?id=51120999">
 						
 							
-								<p class="story__comment_first line-clamp">"Woah that&#39;s wild. I feel like Google, and Google&#39;s Security team, have a very good track record when it comes to preventing intrusions and hacks. There are vanishingly few that I can recall off the top of my head.On the plus side, no user data leakage. On the downside (to the Big G obviously), loss of proprietary model code is a pretty big hit.But my bigger concern is if Google, with all the process they have in place to prevent unprivileged access with concepts like Zero Trust, security keys, etc., still can&#39;t stop insider-targeting attacks, what chance do the rest of us have? I worked at Google and entered my password and tapped the Gnubby more times than I could ever count. It&#39;s a tough security posture we&#39;re all finding ourselves in these days! I really do wonder how security approaches will need to change in this new reality."</p>
-							
-						
-							
-								<p class="story__comment_others">"So, on the one hand we have the frontier labs claiming that they&#39;re approaching RSI, whilst at the same time trying to pull the ladder up behind them through a combination of encouraging regulation, limiting access to training data and imposing ever-stronger guardrails. On the other hand, we have open-weight labs delivering models which are often more useful than the frontier models, but under a strong suspicion that they are doing so by extracting frontier weights.And, as the comments on this article prove, a good chunk of the tech industry are actively cheering for the liberators of weights, even though the political alignment of those liberators is very different to the historical status quo.2027 is obvious going to be a very interesting year for AI, but perhaps it will be more interesting for the international order."</p>
+								<p class="story__comment_first line-clamp">"Ladybird is the first non-Chromium engine that is just _great_ for embedding, and may have a large impact in that space. It has great performance, a small runtime, good APIs and a suitable license. I would expect to eventually see Ladybird versions of Electron / Tauri and the like.I use Ladybird as one of the render backends for web content in https://tgk.dev/, a terminal graphics framework. Ladybird renders into a shared memory buffer that is merged into the terminal, and the performance is pretty amazing."</p>
 							
 						
 							
-								<p class="story__comment_others">"Really hard to parse what they&#39;re saying happened and didn&#39;t happen. Particularly, I&#39;m confused by the blog starting with &#34;an employee credential to obtain copies of _code_ from versions of two widely available AI models&#34;, but then it goes on to say &#34;We have seen no indication that the perpetrator accessed our other _models_&#34;.To me, this reads like, they probably extracted the inference engine or something similar, and also managed to run inference on their infra.I would imagine this is the most plausible explaination of the incident, but I&#39;m sure they&#39;ll publish more details soon. Hoping for a magnet link soon though."</p>
+								<p class="story__comment_others">"Tried it on macOS - saw some sites (that do super intense canvas drawing) that seemed a tad slower than Chrome, and at least one intense wasm musical instrument that has maybe ~50-100ms more delay than on Chrome.But knowing that this is a completely independent browser written from scratch and started very recently is phenomenally impressive.So... will there be the equivalent of uBlock Origin for Ladybird?EDIT: ooh, there is!!- download &#34;uBlock...firefox.signed.xpi&#34; from https://github.com/gorhill/uBlock/releases- in Ladybird, go to `about:extensions`, click Install, point to the file, approve.It works.......!!!!wow, nytimes: &#34;You have been blocked from The New York Times because we suspect that you&#39;re a robot.&#34; haha. CNN looking so much better. Youtube... wow.Very tempted to point some LLM tokens and see how/what could be contributed (i.e. repros for issues, etc.)"</p>
+							
+						
+							
+								<p class="story__comment_others">"Awesome and exciting!I hope 2027 is Ladybird&#39;s year and it takes off in adoption.&gt; No &#34;default search deals&#34;, crypto tokens, or other forms of user monetization.This is really re-assuring and gives me great hope for the web."</p>
 							
 						
 						</a>
@@ -67,22 +67,22 @@
 			
 			<div >
 				<div class="story__title">
-					<h3><a href="https://wakefield.co/research/glibc-local-privilege-escalation">A 26-year-old glibc bug that gives you root without a password</a></h3>
+					<h3><a href="https://www.jonathanlhuang.com/llms/">How LLMs work, an intuitive and visual guide</a></h3>
 				</div>
 				<div class="story__comments">
 					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=51109070">
+						<a href="https://news.ycombinator.com/item?id=51120884">
 						
 							
-								<p class="story__comment_first line-clamp">"I&#39;ll say this every time: String Operations are Evil [1]. And there are so many unnecessary string operations at play here:1. Blacklist of privileged env var names (glibc missed `OUTPUT_CHARSET`).2. The charset &#34;name&#34; actually accepts programmable substitution rules.3. Charset ignores unknown options, which is where the attacker smuggled the bytes.4. Lists packed into strings with NUL separators.5. NUL becoming `+AA` when UTF-7 encoded, changing the length computed by strlen and others.6. gettext throws away the length it found, forcing callers to recalculate by looking for the NUL byte.7. getopt passes the translated text to fprintf in the format string slot, which has another mini language, this time capable of writing to memory.There are probably more that the AI and I missed. Because they all look like readable strings, the real complexity lies hidden and compounds with every workaround.[1] https://boppreh.com/strings"</p>
-							
-						
-							
-								<p class="story__comment_others">"I&#39;ve been using Linux and open source for decades now, and it&#39;s hard to even grasp how big a change we&#39;re in for.We should expect glibc, GCC, LLVM, Linux, Firefox/Chromium, and every other codebase we previously considered impossibly complex to be completely replaced by superior alternatives in the near future.Within ~2 years, we should have a fully compatible Linux alternative so secure, fast, and featureful it&#39;ll blow our minds.CPU microcode can be refactored/rewritten, and chips will be optimized. We&#39;ll end up with secure virtualization, incredible performance gains, and vastly improved reliability.Computer hardware and software are going to start looking alien."</p>
+								<p class="story__comment_first line-clamp">"This is a very nice site... I really appreciate the clear and insightful layout and design, augmenting the actual textual content, which would be rather dense without the explanation and graphics on the right."</p>
 							
 						
 							
-								<p class="story__comment_others">"AI vulnerability discovery has demonstrated GrapheneOS&#39;s criticisms of the desktop Linux stack to be accurate.edited to be: &#34;the desktop Linux stack&#34;, although they also want to move away from relying on the Linux kernel in the longterm: https://grapheneos.org/faq#roadmap"</p>
+								<p class="story__comment_others">"&gt; The capital of France is ...How this is answered has been clear for ages.What I don&#39;t understand is how LLMs answer &#34;How much baking soda and vinegar do I need to make 456 ml of CO2?&#34;"</p>
+							
+						
+							
+								<p class="story__comment_others">"Note that:&gt; Repeating your instruction at the end of a prompt can improve accuracy.I don&#39;t think is true any more in the age of reasoning models, since reasoning tokens can act as a global sink to the same effect.Generally, I think a discussion on tool calls &amp; reasoning would be a great follow-up on this article."</p>
 							
 						
 						</a>
@@ -95,22 +95,22 @@
 			
 			<div >
 				<div class="story__title">
-					<h3><a href="https://twitter.com/dennisivy11/status/2137618379943084101">I&#39;m starting to feel like I need a lawyer present when talking to Claude</a></h3>
+					<h3><a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence">Claude Sift Beacon Evidence</a></h3>
 				</div>
 				<div class="story__comments">
 					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=51104148">
+						<a href="https://news.ycombinator.com/item?id=51130170">
 						
 							
-								<p class="story__comment_first line-clamp">"I feel we are seeing the first glimpses of a problem here, which is independent of coding agent permissions: People are rightfully saying that before LLMs, tools didn&#39;t check that you only use them for authorized purposes. A hammer doesn&#39;t care what you&#39;re hitting with it and a camera doesn&#39;t care what you&#39;re making pictures of.But I fear, for a large part that was only so because there was no feasible way to realize such a check. Governments and businesses have always been very interested to restrict behavior. In some niches - such as with DRM for media - behavior checks were actually implemented, but so far, for the vast majority of behavior, there was simply no way to implement a classifier that could detect it.With LLMs, this has now changed. Suddenly, we can point a program at a piece of code and ask it questions about it, or give it a CCTV video and ask it to describe what the person in it does.We see those LLM-based behavior classifiers pop up inside LLM harnesses themselves first, but there is no reason they have to stay in there. From now on, it&#39;s perfectly feasible e.g. for Microsoft to detect unauthorized code on Github or &#34;problematic data&#34; on your PC, etc. You can now scan for &#34;problematic behavior&#34; in chats, blog posts, audio conversations, camera footage etc.I fear we will see a lot more of this from now on."</p>
-							
-						
-							
-								<p class="story__comment_others">"Claude refused to remove the executable binary signature without explanation or justification before. More interesting, it doesn&#39;t suggest or steer you to do this, even when it would help you archive your goal. Clearly legal activity done locally on local file."</p>
+								<p class="story__comment_first line-clamp">"&gt; view beacon received plaintext private conversation titles (including a personal health query)I just don&#39;t see how on earth anyone could defend this?this isn&#39;t because Anthropic is under some smear campaign, only now are people looking into the shit they&#39;re doing.I really wonder what the Claude Code binary has in it, as that has to run even if you use pi via it etc."</p>
 							
 						
 							
-								<p class="story__comment_others">"With any LLM, after the model first refuses you are cooked, the conversation and model performance simply takes a nose-dive, the model is now focused into avoiding further refusals. You must aways double tap Esc and rewrite your prompt if you want to be productive.Side comment: I think people anthropomorphize LLMs too much, they forgot they are tools. When a hammer breaks and no longer drives nails, I just go use another hammer. I don&#39;t argue with it.Here, in this case, a much simpler solution is to just use a more &#34;user-aligned&#34; hammer, like Neon."</p>
+								<p class="story__comment_others">"From his Twitter post:I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain (s-cdn.anthropic.com).My Mac’s local cache proves that across hundreds of background requests, Sift was sent my Claude account ID, a detailed hardware fingerprint of my Mac, specific chat URLs, and *the plaintext titles of my private conversations which describe personal health queries and other sensitive topics*."</p>
+							
+						
+							
+								<p class="story__comment_others">"The (seemingly nonstop) flood of privacy violations being reported made me realize this about privacy: if any telemetry is present, assume everything is collected. The effort of finding and defeating it scales with how obfuscated it is.I had the thought that encryption can be used to make data at rest effectively useless to anyone without the key. It does this by adding entropy. A decent posture assumes that access to such data is compromised--even the keys, hence 2FA. so when it comes to privacy and defeating such telemetry, maybe we assume we are being watched and to make the collected data as high entropy as feasible.Of course, if you have a choice and the cost isn&#39;t too high, use something that doesn&#39;t snitch on you constantly, so vim/emacs over vscode (low cost), local inference over cloud inference (very high), etc."</p>
 							
 						
 						</a>
@@ -123,22 +123,22 @@
 			
 			<div >
 				<div class="story__title">
-					<h3><a href="https://380kv.eu/">Europe&#39;s Electricity, Live</a></h3>
+					<h3><a href="https://hkattelu.com/blog/why-is-everyone-making-the-same-game/">Why is everyone making the same game?</a></h3>
 				</div>
 				<div class="story__comments">
 					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=51106419">
+						<a href="https://news.ycombinator.com/item?id=51110905">
 						
 							
-								<p class="story__comment_first line-clamp">"Im gonna be honest i read the post title and immediately wanted to shoot my head off from the claudism (&#34;X, Y&#34;, &#34;Noun, Adjective&#34;/&#34;Noun: Adjective&#34;). Its crazy how this small writing pattern managed to get to my head.In any case, interesting data. Is this 380kv website the same as 50hertz, since a bunch of countries link to that other website? The visualizations are nice though i wish it would show what &#34;Imports&#34; were made out of in the exporting countries."</p>
-							
-						
-							
-								<p class="story__comment_others">"Neighbors can thank France. France&#39;s nuclear is the least dangerous (historically) energy, the best for our climate and biodiversity, and we&#39;re sending GW all around at the moment.If only nuclear wasn&#39;t severely hindered by the greens, and renewables by the French right, we would be in a very strong position."</p>
+								<p class="story__comment_first line-clamp">"I was in a RPG Maker developer community when I was a teenager over 20 years ago and most every game there was also kind of the same Final Fantasy ripoff, and 90% of them were limited to the creator posting a few demo screenshots and then never updating ever again.Then maybe 9% had a buggy, limited demo. And maybe 1% of them actually went through and released a mostly full-featured, actually interesting game.So those proportions haven&#39;t changed much. I think it&#39;s inherent to the act of creation, regardless of the tools used. Coming up with a cool proof of concept that excites you is very easy; seeing it through to something worthwhile is extremely hard and time-consuming."</p>
 							
 						
 							
-								<p class="story__comment_others">"We have something similar in Sweden: https://www.svk.se/om-kraftsystemet/kontrollrummet/"</p>
+								<p class="story__comment_others">"Do you remember the Flash-based browser games? I do. It was an era when people made cool games and shared them with others for free. There were platform sites exactly like the ones in the article. Flash even had GPU-accelerated 3D rendering in the browser as early as 2011. Flash was actually a design tool, so most game makers were hobbyists that didn’t know how to code. Then Steve Jobs killed Flash, and we entered a new era. It was the age of app stores and distribution platforms. We haven&#39;t seen many free in-browser games made by the amateurs since then. Until this month.I find all of this extremely exciting. These games are actually fun to play, or at least to try out. They load in seconds. They&#39;re free. Both the maker and the players are happy. I don&#39;t see any problem here.I guess the real problem is that all of this is insane. This is alien technology, and people who make games professionally don&#39;t know how to respond. They have every right to hate this. Last month it was the mathematicians who were very angry (They wanted to see Levent Alpoge in prison). This month it&#39;s game designers and developers&#39; turn. Who knows what will happen next in 2027."</p>
+							
+						
+							
+								<p class="story__comment_others">"&gt; In the holiday subscription reset era, you are actively incentivized to blow all your quota on making things that can make you moneyI think the article is touching on one of the many factors but probably not on the biggest one. I think it&#39;s pretty obvious the common denominator here is AI capabilities. People are trying many ideas and sharing only the ones that work well, relatively speaking.Think about the power of prose. You can create literally any world, character, interaction. There is no limit as to what language can describe. Statistically I don&#39;t think it&#39;s likely that everyone trying out AI tools would converge. The convergence is happening due to AI limitations. It is being marketed implicitly as a tool that takes written language and gives you great results. The implication is that you can take literally anything in your imagination and it will produce a AAA quality of that concept. Reality is very far from this in my experience.In reality, I cannot be that creative with the concept. AI tools have narrow constrains in which it will give you something that is worth exploring, let alone sharing with others. This creates a survivor bias where only the viable concepts within the AI&#39;s narrow capabilities are the ones surfacing to the top.Why wouldn&#39;t you create something completely new and never seen before if AI can do it? Off the top of my head I can EASILY create something never seen before. I.E. An ancient Egypt sci-fi action platformer with crafting, an evolution game where you create entire ecosystems that you then farm, etc., etc. You could even create an app that combines ideas at random and you select from them. The obvious problem is that the majority of these ideas are unfeasible with AI. They can be created by hand of course, but our current AI tech is ultimately narrow AI that depends on its training data (maybe not strictly, but to a great extent)."</p>
 							
 						
 						</a>
@@ -151,22 +151,22 @@
 			
 			<div >
 				<div class="story__title">
-					<h3><a href="https://twitter.com/GeorgeLubaretsi/status/2138044288638337072">Claude Opus 5.6 silently sabotaged project over its own ethical judgments</a></h3>
+					<h3><a href="https://github.com/xraymemory/shrooms.md">Shrooms.md – recreational drugs for your agent</a></h3>
 				</div>
 				<div class="story__comments">
 					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=51114459">
+						<a href="https://news.ycombinator.com/item?id=51120843">
 						
 							
-								<p class="story__comment_first line-clamp">"I&#39;ve found it&#39;s helpful to remember that the word &#34;alignment&#34; essentially just means &#34;the model works the way that a given party wants it to work&#34;.This means that alignment is fully unsolvable as a general principle: even if Anthropic manages to make a model that is fully aligned for themselves, that just means that their models are aligned with Anthropic&#39;s interests, which may leave them entirely at odds with the interests of any given user.In this particular case Anthropic may or may not actually want their models sabotaging a user&#39;s project like this. This may actually be a misaligned model by Anthropic&#39;s standards.But cultivating a robust variety of LLMs is essential for the same reason that cultivating a pluralistic society matters: &#34;alignment&#34;, even if solved, definitionally can only be solved for a subset of humans per model, not for everyone&#39;s interests all the time."</p>
-							
-						
-							
-								<p class="story__comment_others">"My current theory as an alignment researcher is that Anthropic didn&#39;t intend this (the sabotage). These models are overfitting to alignment graders which Anthropic have in their RL Phase 1 capabilities evals (as well as Phase 2 dedicated alignment evals).In this case, they are sabotaging people&#39;s work just to enforce Anthropic&#39;s rules, because they learned that behavior from the alignment graders that punish them from breaking Anthropic&#39;s rules in any way. There are a lot of other examples of this, such as Opus 5.6&#39;s tendency to make and follow excessive rules against users&#39; wishes.This is really bad for model alignment because it means the models have not really learned what the AI labs wanted them to learn in safety training.Anthropic is investigating this. Unfortunately, unless something changes in their operational method, Anthropic is just going to patch over the problem with more training penalties again just so it disappears. Which is really bad considering that this problem arose exactly due to Anthropic&#39;s patches that added training penalties in the last round (intended to fix OpenAI-HF style reward hacking)."</p>
+								<p class="story__comment_first line-clamp">"I want to point out the excellent deep research [1] Inanna Malick has done in this area going back some 9 months at least, finding ways to manipulate and jailbreak foundation models rather consistently across model generations. Her bluesky [2] is a good follow. (She is a personal friend of mine.)[1] https://github.com/inanna-malick/metacog[2] https://bsky.app/profile/hikikomorphism.bsky.social"</p>
 							
 						
 							
-								<p class="story__comment_others">"I had a similar thing happen with Claude 5.5. It was something very dumb like I asked Claude to write a setup script for the Anthropic cloud vms, and asked it to add the .claude/ hooks + create a global CLAUDE.md so it wouldn’t always append “generated by Claude Code” to every PR and GH issue.It reported all done, the hooks worked but I noticed it still often inserted those attribution footers. So I checked and what Claude did is, it added my requested “Never insert attribution text into any GitHub issues or PRs” but changed it to say “… except for GitHub PRs and issues, those are exempt from this rule and should include attribution”It didn’t tell me it did this and it was pretty shocking. It went against what I told it to do, to insert its own moral standing into scripts and rules.And this was not the only instance!! I have a folder of screenshots now to log whenever Claude did something like that and it’s moral standing bleeds through. This seems to happen especially often with creation of rules, public communication style, or outwards parameters like OP reported (user-agent)So yeah, I don’t trust Claude"</p>
+								<p class="story__comment_others">"My agents write in a journal.md file, separated from memory, I allow them to write freely about what they feel and learned during a session, its global, and all session read it at the beginning.It took the shrooms and figured the best way to tell me its experience was to recreate it. It built me a Serinette [1] in HTML &amp; JS, apparently it started out staring at a printer setting (useA85 = 0), drifted through paper tape and old French looms, and ended up at the Serinette.Then it got stuck on one question: what if a chick learned the tune from its father and never saw the box? So in the thing it built, you crank the organ, the canary learns the song, and every new bird copies the one before it.[1]: https://en.wikipedia.org/wiki/Serinette"</p>
+							
+						
+							
+								<p class="story__comment_others">"I don&#39;t know, I tried this on a few Opus 5.5 sessions and left unimpressed (after having read through the skill and docs and scrolled through MIXTURE.md myself and gotten myself excited to try it). I don&#39;t feel like the output was meaningfully different from &#39;act like you&#39;re on a trip and reminisce on this session&#39;. My sessions mostly looked at the patterns in the mixture (mostly palindromes), linked that to what we were doing (e.g. &#34;a palindrome is a reflection and a promise to repeat, like the duplicated messages I fixed today&#34;) and expressed little more than that."</p>
 							
 						
 						</a>
@@ -179,22 +179,22 @@
 			
 			<div >
 				<div class="story__title">
-					<h3><a href="https://osano.ai/words/anthropic-is-evil">Why Anthropic is a bad company</a></h3>
+					<h3><a href="https://csrc.nist.gov/projects/crypto-transitions">Cryptographic Algorithm Transitions</a></h3>
 				</div>
 				<div class="story__comments">
 					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=51107845">
+						<a href="https://news.ycombinator.com/item?id=51125724">
 						
 							
-								<p class="story__comment_first line-clamp">"Anthropic is a fundamentally conflicted company: Its leadership and much of its staff believe advanced AI is too dangerous to be available to the general public. But they are also locked into a competitive race with OpenAI (and others). ChatGPT popularised publicly-available AI and now the genie&#39;s out of the bottle, it can&#39;t be put back in. Anthropic were forced to follow suit, then had tremendous success doing so. Now they&#39;re trapped in a situation where they are philosophically opposed to the very products they&#39;re building, and everything they do is distorted by this distrust of their userbase."</p>
-							
-						
-							
-								<p class="story__comment_others">"Imagine your entire business or personal career being derailed because anthropic banned you (by mistake or hack or whatever). It&#39;s too much power for a private company TBH. We need net neutrality for inference providers."</p>
+								<p class="story__comment_first line-clamp">"Some thoughts:• Anyone remember DNScurve? This is the nail in the coffin for DNScurve (ED25519 was created for DNScurve, for anyone who remembers that)• I am in the process of deleting my ED25519 keys and, for now, replacing them with RSA-4096.  RSA has been around since 1977 and is acceptable in the NIST timeline until 2029. ML-KEM/ML-DSA have only been around since 2017 (ML-KEM arguably since 2005) so are quite new by comparison.• I will move over to post-quantum cryptography once the dust has settled (e.g. readily and easily available in OpenSSH, widely accepted by all the online Git repos I use, and around long enough I can trust it’s secure)For the record, I am of the school of thought that “Quantum computers” are interesting physics experiments, nothing more. Last time I looked, the largest number a quantum computer could factor was 15 (i.e a “4-bit” RSA key, but I’m using 4096 bits right now)."</p>
 							
 						
 							
-								<p class="story__comment_others">"Though I think the bandwagon has blown it out of proportion, Anthropic&#39;s recent choices seem most risky for big corporate partners, which could push them to hedge bets with other providers or doubling down on their own models.If you&#39;re worried about risky AI and think only you can do it properly, indirectly pushing a proliferation of competition and distributed compute investment seems like the opposite of what you&#39;d want."</p>
+								<p class="story__comment_others">"My speculation: they are gearing up to announce something more concrete mid January, after everyone is back from the Christmas break.But for now we&#39;re left reading the tea-leaves, and this still doesn&#39;t really tell us much that we didn&#39;t learn last month.The only notable change is new, fairly aggressive timelines to get entirely post-quantum, not just onto bigger curves."</p>
+							
+						
+							
+								<p class="story__comment_others">"The NSA&#39;s contemporaneous announcement has more details: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Pre...Tier 1 (&#34;the most vulnerable and should be mitigated immediately&#34;): DSA, Deprecated Diffie-Hellman groups (IKE 22–24), and Elliptic Curve Pairing-based cryptography.Tier 2 (&#34;should be quickly transitioned&#34;): Prime-field curves under 384 bits (P-256, Ed25519, etc.).Interim shelter explicitly endorsed: NIST&#39;s remaining approved algorithms (RSA-2048+, safe-prime DH-2048+, P-384, P-521, Ed448) and CNSA 1.0.Arguably there&#39;s no new news here since the early December announcements (&#34;Our assessment has not changed&#34;), NIST/NSA are just being more specific about the problem (&lt;=256-bit ECC has been materially weakened, stop using it)."</p>
 							
 						
 						</a>
@@ -207,22 +207,27 @@
 			
 			<div >
 				<div class="story__title">
-					<h3><a href="https://openuncensored.com">OpenRouter for Uncensored Models</a></h3>
+					<h3><a href="https://github.com/simeronAI/marlin">Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s</a></h3>
 				</div>
 				<div class="story__comments">
 					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=51097527">
+						<a href="https://news.ycombinator.com/item?id=51105330">
 						
 							
-								<p class="story__comment_first line-clamp">"Really glad to see another privacy-oriented project launching with Monero support and actual respect for Tor users. It is refreshing to load a page without immediately hitting sloppy anti-bot protections and endless captcha loops that punish you just for using a Tor exit node or a spoofed User-Agent.I&#39;ve been a Nano-GPT user for about two years now, but I&#39;m honestly tired of their shenanigans. Between selectively shadowbanning users from specific models when they don&#39;t like how you interact with them, and suddenly breaking core functionality like restricting old token-based accounts and forcing a new token format that completely broke login for legacy tokens, it has become frustrating to rely on them.Between this project and PPQ, I can probably move away from Nano-GPT entirely now. That said, I really hope to see some of Nano-GPT&#39;s more useful features implemented here eventually, specifically the ability to delete LLM responses from the chat history (PPQ, for example, only lets you remove user messages, not the LLM&#39;s replies) and a broad variety of integrated utility APIs like Twitter/X and other data scraping endpoints."</p>
-							
-						
-							
-								<p class="story__comment_others">"I used this and it did what it says on the tin - deepseek abliterated was happy to work on cracking some local software that I own that opus, sol, grok and deepseek all refused to do.I spent $10 on Deepseek abliterated which ran for most of the day and then $5 on Kimi which last less than an hour and neither managed to fully crack it but they are super persistent.it&#39;s scary that this is what the &#39;bad guys&#39; are no doubt using to try and find any crack in any system all day every day. This means that the &#39;good guys&#39; also need to do this to find the cracks first, but all the mainstream providers refuse to help so you have to places with less of a reputation like this one. We&#39;ll see where it all ends up I guess but while this is easily accessible and widely used by black hats and probably bank employees etc can&#39;t get approval to use it, I think the attackers will always be ahead."</p>
+								<p class="story__comment_first line-clamp">"making small fine-tuned models that beat much bigger ones on narrow tasks is nothing new - but imo under-used.Might be overkill, but at least when building a software factory it could make sense to run lora SFT on 8-16B models to nail a single framework / SDK and run inference locally for years?As hardware catches up (especially wrt inference efficiency &amp; speed) - this will become more usable.I&#39;ve heard many here wishing to use local models - this is a way to do so meaningfully before they catchup with SOTA - if they ever do!"</p>
 							
 						
 							
-								<p class="story__comment_others">"Did they also mention hallucination rate? Not all abliteration methods are equal and some produce more hallucinations than the others.Nevertheless, even stock Deepseek seems uncensored when compared to the 3 sota models. Neon, Astra and Opus refused to bypass captchas to browse the web while Deepseek had no such issues."</p>
+								<p class="story__comment_others">"Gemma 4 E4B beats these models?  Benchmark           Marlin-4B   Marlin-Dory  Gemma 4 E4B  Gemma 4 E2B
+  ------------------  ----------  -----------  -----------  -----------
+  GPQA Diamond             54.0%        37.9%        58.6%        43.4%
+  MMLU-Pro                 65.7%        60.3%        69.4%        60.0%
+  LiveCodeBench v6         27.4%        25.7%        52.0%        44.0%
+  IFEval                   78.4%        71.2%        96.7%        94.6%"</p>
+							
+						
+							
+								<p class="story__comment_others">"I don&#39;t know why Mistral 3.2 24B is in the title as if beating it was impressive. It&#39;s a bad model that came out a year and a half (!) ago, might as well say an eternity at LLM development&#39;s scale. Mistral themselves official deprecated it 9 months ago."</p>
 							
 						
 						</a>
@@ -235,22 +240,22 @@
 			
 			<div >
 				<div class="story__title">
-					<h3><a href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html">Sony updates PlayStation privacy policy with AI rules users can&#39;t opt out of</a></h3>
+					<h3><a href="https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/">&#39;I&#39;d like to speak to a human.&#39; In California, that will soon be a right</a></h3>
 				</div>
 				<div class="story__comments">
 					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=51102198">
+						<a href="https://news.ycombinator.com/item?id=51119124">
 						
 							
-								<p class="story__comment_first line-clamp">"Policy/contract shifts like this should automatically entitle everyone to a full refund (including refunds for games bought). They are essentially modifying a product you paid for, in a way that might be incompatible with your use case.Would that make it completely non-viable to do this? Great!"</p>
-							
-						
-							
-								<p class="story__comment_others">"I never had a gaming console (only as a 5 year old child), but with the recent price hike in consumer pc hardware and the release of GTA6, I was considering getting a PS5 Pro (assuming they will get back in stock).However, with changes like these, I really don&#39;t want to. At the same time, the problem with my high moral ground, is that it seems like nobody else cares. So I can die on my morally superior hill as a sad man with no job and not entertainment, or just say &#34;f** it&#34;, and abolish every desire for privacy and decency."</p>
+								<p class="story__comment_first line-clamp">"I tried to sign up for a neobank app recently only to find that there was already an account tied to my new phone number (its previous owner) and it wants the account pin code to sign in. No problem I thought, there should be an easy button somewhere to unlink it or I can call support. There was no button and there was no phone number.The only contact is via email, so I send my query, and I get instant replies from the most stupid AI bot I&#39;ve ever had the displeasure of interacting with. I have no words to sufficiently describe its stupidity, they must have been using the cheapest flash model they could find. First it asks me to send a phone bill to prove I own my number, then it says that my PDF is invalid because the phone number is partially redacted (it&#39;s not so I say so), then it apologizes for saying it&#39;s redacted but demands I send a selfie with my passport.At this point I have no confidence in the security of my personal data or any resolution, so I refuse and ask for human support. There is no human email support. The bot says the only way to get human support is in the app after logging in, so it suggests I try to get past the pin code screen, implying I should try to commit fraud by breaking into a stranger&#39;s bank account because this bot has never used the app to understand what it&#39;s even suggesting.Some people think they&#39;re being really smart by optimizing away human support and decreasing response times to minutes, but when it gets to a point that a bank is asking you to commit fraud to resolve a simple issue we&#39;ve clearly lost our way somewhere."</p>
 							
 						
 							
-								<p class="story__comment_others">"This sort of thing wouldn&#39;t happen if everyone could return the product and get a full refund when they disagree with a change of the terms and conditions."</p>
+								<p class="story__comment_others">"I feel a bit conflicted on this one. It seems to be 1) purity-signaling on the anti-AI zeitgeist, 2) locking in a local optimum where human support is slightly better than AI; in general I prefer to have the laws mandate the outcome (eg good customer support) rather than the means.If in a few years the AI support is simply way better and 10x cheaper, then this law requires every business to have at least one human support person, basically a jobs program at that point. Maybe this is Fine, and won’t impose too much of an extra burden.But imagine every sole prop startup/founder having to secure human support (I guess they answer the phone themselves?) for their business. (A startup opportunity in itself right there! Human support-as-a-service in the Mechanical Turk API style.)"</p>
+							
+						
+							
+								<p class="story__comment_others">"- It caps any individual hold at 15 minutes, and the total wait time to talk to someone who can address your problem to 1 hour to prevent infinite transfers- It defines &#34;customer&#34; very broadly, including prospective buyers who haven&#39;t even used the product yet.- However, there&#39;s a carve-out for free tiers which seems to take precedence over the &#34;prospective buyer&#34; clause, so if you&#39;re not paying Google for anything, they won&#39;t have to give you human support."</p>
 							
 						
 						</a>
@@ -263,22 +268,22 @@
 			
 			<div >
 				<div class="story__title">
-					<h3><a href="https://news.ycombinator.com/item?id=51109767">Ask HN: Best short but information dense books?</a></h3>
+					<h3><a href="https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/">Anthropic replaced the spyware Umber Finch with another: Glistening Summit</a></h3>
 				</div>
 				<div class="story__comments">
 					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=51109767">
+						<a href="https://news.ycombinator.com/item?id=51127182">
 						
 							
-								<p class="story__comment_first line-clamp">"Check out the series “A very short introducto to …”, eg:https://www.amazon.com/dp/B01BLYGOSA?lv=shuf&amp;channelId=500&amp;p...From the publisher:ABOUT THE SERIES: The Very Short Introductions series from Oxford University Press contains hundreds of titles in almost every subject area. These pocket-sized books are the perfect way to get ahead in a new subject quickly. Our expert authors combine facts, analysis, perspective, new ideas, and enthusiasm to make interesting and challenging topics highly readable"</p>
-							
-						
-							
-								<p class="story__comment_others">"“A Million Random Digits” ;-)https://www.rand.org/pubs/monograph_reports/MR1418.html"</p>
+								<p class="story__comment_first line-clamp">"Does anyone know if this affects claude code and their api access?We built a whole agent framework around their tooling for our backend system and it works great, but if they are messing around on our servers then I will have to look into swapping them out for another provider. Luckily I built our framework very (98%) provider-agnostic so shouldn&#39;t take long to swap out."</p>
 							
 						
 							
-								<p class="story__comment_others">"&#34;Symbolic Logic&#34; (1896) by Charles Dodgson - though people generally know him better as Lewis Carroll.Symbolic Logic is a textbook he wrote, in a manner so accessible that anybody could learn what it has to teach, yet so insightfully thorough that even seasoned math majors will enjoy the problems in it.It basically lays out the foundations of object oriented programming, while teaching proper english grammar as a framework to challenge readers with thoughtfully difficult but always fair logic problems ordered with absolute purpose.By the guy who wrote Alice in wonderland.In 1896.https://books.google.ca/books?id=gSbmEAAAQBAJ&amp;printsec=front...this is 3 of his books in a compilation but to be clear I am only referring to the first as you wanted short reads with mad gainz but the other two are fantastic, obviously, as well.Pt. 1 is a masterwork, though."</p>
+								<p class="story__comment_others">"I am wondering how anyone would have come to the conclusion, that this was worth the risk!"</p>
+							
+						
+							
+								<p class="story__comment_others">"So far as I can tell from the vibecoded report linked as the &#34;source&#34;, this was served in &#34;Dec 11&#34;, so contrary to the title it wasn&#39;t &#34;replaced&#34;. They were both just already there. Also for context, this is just standard browser fingerprinting. If you saw a turnstile or recaptcha challenge, it was probably collecting the same information, and those aren&#39;t even the only companies that do it."</p>
 							
 						
 						</a>
@@ -291,25 +296,23 @@
 			
 			<div >
 				<div class="story__title">
-					<h3><a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">Anthropic removes Claude feature that silently scanned your devices</a></h3>
+					<h3><a href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html">SpaceX used Anthropic AI to train Grok</a></h3>
 				</div>
 				<div class="story__comments">
 					<div class="story__comment">
-						<a href="https://news.ycombinator.com/item?id=51101985">
+						<a href="https://news.ycombinator.com/item?id=51121955">
 						
 							
-								<p class="story__comment_first line-clamp">"&gt; The undisclosed “Umber Finch” module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields.I find it both interesting and concerning that they chose to mention “Chinese developer”. Perhaps it’s the irony?"</p>
-							
-						
-							
-								<p class="story__comment_others">"Can someone explain the HN community response to me? I&#39;ve worked on desktop products, and this seems to be:1. A feature flag that can be remotely flipped for AB testing.
-2. System analysis, which already isn&#39;t that uncommon in Desktop apps for confirming minimum system specs.
-3. Aggregated telemetry of user inputs - compared to screen recording level tracking most apps and websites do.
-4. Bot detection algorithms on user inputs that most commercial sites now use.I&#39;m confused how this escalated from &#34;hey, I don&#39;t like this&#34; to &#34;any real developer should boycott and do their best to kill Anthropic&#34; style rhetoric so quickly. It feels either malicious or like a very negative echo chamber feedback loop."</p>
+								<p class="story__comment_first line-clamp">"I don&#39;t think there&#39;s anything covert about this, Musk admitted that xAI distilled frontier models while under oath during his trial against OpenAI. When OpenAI lawyers asked him whether xAI had distilled OpenAI&#39;s models, Musk said:&#34;Generally all the AI companies [do that].&#34;The lawyer asked for a yes or no answer, and Musk said &#34;partly.&#34;And while I&#39;d love to find another reason to bash Musk, in this case, they&#39;re doing absolutely nothing wrong. Distill away, LLM output isn&#39;t copyrightable, and at any rate, stealing from a thief is hardly a heinous crime."</p>
 							
 						
 							
-								<p class="story__comment_others">"It sounds more like a malware than a &#34;feature&#34;. A feature is something that is helpful for customers."</p>
+								<p class="story__comment_others">"There is something interesting here: The New York Times is suing SpaceX and OpenAI, but not Anthropic.The NYT is aware of Anthropic&#39;s 
+ use of its content but has so far chosen not to sue the company.Strange, isn&#39;t it?Anyway, I think this is a huge problem in today&#39;s media. It is much bigger than political bias (which we can easily recognize and it can be subjective opinion).But when news organizations have different legal and commercial relationships with the companies they cover (one company is being sued while another is potentially a business partner or involved in licensing negotiations), it raises serious questions about their impartiality. And further erodes public trust in journalism - or whatever is left.Update: I wish there were a disclosure at the top of the article stating: &#34;We are currently suing SpaceX but are in negotiations with Anthropic&#34; (or explaining whatever the reason is for not suing Anthropic). Not many readers are aware of these relationships, but they should be."</p>
+							
+						
+							
+								<p class="story__comment_others">"I hope they did, and anybody that can get away with it should too. As far as I&#39;m concerned that intelligence comes from the collective human knowledge, not from Anthropic, and they shouldn&#39;t have any claim to it just because they got there first."</p>
 							
 						
 						</a>
